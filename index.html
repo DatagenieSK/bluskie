@@ -1,372 +1,2357 @@
 <!DOCTYPE html>
 <html lang="en" class="bs-lock">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bluskie | Cleaning products and services</title>
-<meta name="description" content="Factory-direct cleaning products, machines and services for homes and businesses.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;800&display=swap" rel="stylesheet">
-<style>
-:root{--paper:#FAF8F5;--surface:#fff;--blue:#3B7DC9;--brand:#2A64A8;--on-brand:#fff;--blue-soft:#BCD3EE;--wash:#EAF2FB;--gwash:#E4F2CF;--green:#8DC63F;--green-deep:#2E7A34;--ink:#15202B;--muted:#55636F;--line:#E4DFD7;--deep:#16385F;--idle:#A4ADB5;--grime:#C3CAD1;--grime-dark:#8E979F;
- box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--paper:#0E1822;--surface:#152331;--blue:#5B9BE6;--brand:#5B9BE6;--on-brand:#0E1822;--blue-soft:#1E3A5C;--wash:#14283B;--gwash:#1B2E17;--ink:#E8EEF3;--muted:#9AA8B4;--line:#243443;--deep:#0B2340;--idle:#5A6772;--grime:#33414D;--grime-dark:#232F39}}
-:root[data-theme="dark"]{--paper:#0E1822;--surface:#152331;--blue:#5B9BE6;--brand:#5B9BE6;--on-brand:#0E1822;--blue-soft:#1E3A5C;--wash:#14283B;--gwash:#1B2E17;--ink:#E8EEF3;--muted:#9AA8B4;--line:#243443;--deep:#0B2340;--idle:#5A6772;--grime:#33414D;--grime-dark:#232F39}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 7rem)}
-html.bs-lock{overflow:hidden}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 Nunito,system-ui,sans-serif}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--paper);z-index:50}
-a{color:inherit}h1,h2,h3{font-family:"Lilita One","Arial Rounded MT Bold",Impact,sans-serif;font-weight:400;line-height:1.08;margin:0}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
-.wrap{width:min(1180px,100% - 2rem);margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;padding:.8rem 1.4rem;border-radius:999px;font:800 1rem Nunito,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
-.btn-g{background:var(--green);color:#15301A}.btn-o{border-color:var(--brand);color:var(--brand)}.btn-b{background:var(--brand);color:var(--on-brand)}
-.top{background:var(--deep);color:#EAF2FB;font-size:.85rem;font-weight:800}
-.top .wrap{display:flex;justify-content:space-between;gap:.3rem 1.5rem;flex-wrap:wrap;padding:.5rem 0}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
-.bar>.wrap{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
-.logo{font:400 1.9rem/1 "Lilita One",sans-serif;color:var(--blue);text-shadow:.05em .06em 0 var(--blue-soft);text-decoration:none;white-space:nowrap}
-.search{flex:1;display:flex;min-width:0;border:2px solid var(--line);border-radius:999px;background:var(--surface);overflow:hidden}
-.search input{flex:1;min-width:0;border:0;background:transparent;padding:.65rem 1rem;font:inherit;color:inherit}
-.search button{border:0;background:var(--brand);color:var(--on-brand);font:800 .95rem Nunito,sans-serif;padding:0 1.3rem;cursor:pointer}
-.acts{display:flex;gap:.2rem}
-.ic{border:0;background:transparent;font:800 .95rem Nunito,sans-serif;color:inherit;padding:.55rem .8rem;border-radius:999px;cursor:pointer;text-decoration:none}
-.ic:hover{background:var(--wash)}.ic b{background:var(--green);color:#15301A;border-radius:99px;padding:0 .5rem;margin-left:.3rem;font-size:.82rem}
-.menu{border-top:1px solid var(--line)}.menu .wrap{display:flex;gap:.2rem;overflow-x:auto;padding:.3rem 0}
-.menu a{padding:.5rem .9rem;border-radius:999px;text-decoration:none;font-weight:800;white-space:nowrap}.menu a:hover{background:var(--wash)}
-.hero{padding:clamp(2rem,6vw,4.5rem) 0}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
-.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);max-width:14ch}
-.hero .lead{max-width:46ch;color:var(--muted);font-size:1.1rem;margin:1.1rem 0 1.7rem}
-.cta{display:flex;gap:.8rem;flex-wrap:wrap}
-.cmp{position:relative;aspect-ratio:5/4;border-radius:36px;overflow:hidden;border:4px solid var(--surface);box-shadow:0 24px 50px -24px rgba(36,87,143,.55);--p:50%}
-.lay{position:absolute;inset:0}
-.after{background:radial-gradient(circle at 72% 22%,rgba(255,255,255,.65),transparent 38%),linear-gradient(rgba(255,255,255,.28) 2px,transparent 2px) 0 0/100% 33.333%,linear-gradient(90deg,rgba(255,255,255,.28) 2px,transparent 2px) 0 0/25% 100%,linear-gradient(135deg,#66A8EC,#2F72BC)}
-.before{clip-path:inset(0 calc(100% - var(--p)) 0 0);background:radial-gradient(ellipse 22% 14% at 18% 22%,#ECF0F3 0 55%,transparent),radial-gradient(ellipse 18% 12% at 62% 30%,#E3E9EE 0 55%,transparent),radial-gradient(ellipse 26% 16% at 40% 68%,#ECF0F3 0 55%,transparent),radial-gradient(ellipse 16% 12% at 84% 74%,#E3E9EE 0 55%,transparent),radial-gradient(ellipse 14% 10% at 10% 84%,#ECF0F3 0 55%,transparent),linear-gradient(rgba(0,0,0,.2) 2px,transparent 2px) 0 0/100% 33.333%,linear-gradient(90deg,rgba(0,0,0,.2) 2px,transparent 2px) 0 0/25% 100%,linear-gradient(135deg,#8DA2B6,#6F879D)}
-.st{position:absolute;fill:#fff}.s1{width:52px;right:14%;top:12%}.s2{width:28px;right:30%;top:30%}
-.line{position:absolute;top:0;bottom:0;left:var(--p);width:4px;margin-left:-2px;background:linear-gradient(var(--green),#fff,var(--green));box-shadow:0 0 16px 3px rgba(141,198,63,.6)}
-.knob{position:absolute;top:50%;left:var(--p);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:var(--green);color:#15301A;display:grid;place-items:center;font-weight:800}
-.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.cmp:focus-within{outline:3px solid var(--blue);outline-offset:4px}
-.tag{position:absolute;bottom:1rem;padding:.2rem .8rem;border-radius:99px;background:rgba(21,32,43,.72);color:#fff;font-size:.85rem;font-weight:800}.tag.l{left:1rem}.tag.r{right:1rem}
-.cap{margin:.7rem .5rem 0;color:var(--muted);font-size:.92rem;text-align:center}
-.trust{border-block:1px solid var(--line);background:var(--surface)}
-.trust ul{list-style:none;margin:0;padding:1rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:.7rem 1.5rem}
-.trust li{font-weight:800;display:flex;gap:.6rem;align-items:center}
-.trust li::before{content:"";flex:none;width:.8rem;height:.8rem;background:var(--green);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
-.sec{padding:clamp(2.5rem,6vw,4.5rem) 0}.sec h2{font-size:clamp(1.9rem,4vw,2.7rem)}
-.sec-h{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.6rem}
-.more{font-weight:800;color:var(--brand)}
-.cats{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:1rem}
-.cat{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;min-height:190px;border-radius:24px;text-decoration:none}
-.cat h3{font-size:1.7rem}.cat p{margin:.3rem 0 0;max-width:32ch}
-.cat.big{grid-row:span 2;border-radius:40px;background:var(--deep);color:#fff}.cat.big h3{font-size:2.3rem}
-.cat.mid{background:var(--wash)}.cat.low{background:var(--gwash)}
-.cat svg{position:absolute;right:8%;top:8%;width:34%;max-width:170px;aspect-ratio:100/130;height:auto;transform:rotate(8deg)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
-.pic{position:relative;display:grid;place-items:center;aspect-ratio:1;background:var(--wash)}
-.pic>svg{width:44%;aspect-ratio:100/130;height:auto}
-.off{position:absolute;left:.8rem;top:.8rem;background:var(--green);color:#15301A;font-weight:800;font-size:.85rem;padding:.1rem .65rem;border-radius:99px}.off.new{background:var(--brand);color:var(--on-brand)}
-.wish{position:absolute;right:.6rem;top:.6rem;width:2.5rem;height:2.5rem;border-radius:50%;border:0;background:var(--surface);color:var(--muted);cursor:pointer;font-size:1.1rem}.wish[aria-pressed="true"]{color:#D6406A}
-.bd{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
-.nm{font:800 1rem/1.3 Nunito,sans-serif}.nm a{text-decoration:none}.nm a:hover{text-decoration:underline}
-.sz{color:var(--muted);font-size:.9rem}.pr{display:flex;align-items:baseline;gap:.5rem;margin:auto 0 .5rem;padding-top:.4rem}.pr b{font-size:1.3rem}.pr s{color:var(--muted)}
-.offer{position:relative;overflow:hidden;background:var(--deep);color:#fff;border-radius:40px;padding:clamp(1.6rem,5vw,3.5rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center}
-.offer h2{font-size:clamp(2rem,4.5vw,3.2rem);max-width:16ch}.offer p{max-width:44ch;opacity:.88}
-.clock{display:flex;gap:.6rem;margin:1.3rem 0}.clock div{background:rgba(255,255,255,.1);border-radius:16px;padding:.6rem 0;text-align:center;width:4.4rem}
-.clock b{display:block;font:400 1.9rem/1 "Lilita One",sans-serif}.clock span{font-size:.8rem;opacity:.8}
-.big-price{position:relative;text-align:center}.big-price b{font:400 clamp(3rem,7vw,4.6rem)/1 "Lilita One",sans-serif;color:var(--green)}.big-price s{display:block;opacity:.7}
-.offer>svg{position:absolute;right:-60px;bottom:-70px;width:420px;opacity:.16;pointer-events:none}
-.svc{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
-.svc p{color:var(--muted);max-width:42ch;margin:1rem 0 1.5rem}
-.svc dl{margin:0}.svc dt{font:400 1.45rem/1.2 "Lilita One",sans-serif;padding-top:1.2rem;border-top:1px solid var(--line)}.svc dd{margin:.3rem 0 1.2rem;color:var(--muted)}
-.why{background:var(--wash)}.why .list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem 3rem}
-.why h3{font-size:1.4rem}.why p{margin:.4rem 0 0;color:var(--muted);max-width:40ch}
-footer{background:var(--deep);color:#EAF2FB;padding:3rem 0 1.5rem}
-footer a{text-decoration:none;opacity:.9}footer a:hover{text-decoration:underline}
-.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:2rem}
-footer h3{font:800 1rem Nunito,sans-serif;margin-bottom:.7rem}footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
-footer address{font-style:normal;display:grid;gap:.4rem}
-.news{display:flex;gap:.5rem;margin-top:1rem;max-width:380px}
-.news input{flex:1;min-width:0;border:0;border-radius:99px;padding:.7rem 1rem;font:inherit}
-.fine{margin-top:2rem;padding-top:1rem;border-top:1px solid rgba(255,255,255,.18);font-size:.88rem;opacity:.85}
-@media (max-width:860px){
- .hero .wrap,.svc,.offer{grid-template-columns:1fr}.cats{grid-template-columns:1fr;grid-template-rows:auto}.cat.big{grid-row:auto;min-height:260px}
- .fg{grid-template-columns:1fr 1fr}.why .list{grid-template-columns:1fr}
-}
-@media (max-width:620px){
- .bar>.wrap{flex-wrap:wrap}.search{order:3;flex-basis:100%}.acts{margin-left:auto}.logo{font-size:1.6rem}.fg{grid-template-columns:1fr}
-}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.hero{position:relative;overflow:hidden}.hero .wrap{position:relative;z-index:1}
-.bubs{position:absolute;inset:0;pointer-events:none}
-.bar{transition:box-shadow .3s}.bar.stuck{box-shadow:0 10px 24px -18px rgba(0,0,0,.4)}
-@media (prefers-reduced-motion:no-preference){
- html.bs-lock .hi,html.bs-lock .wd{opacity:0}
- .wd{display:inline-block;opacity:0}
- html:not(.bs-lock) .hi{animation:rise .9s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.2s + var(--i,0)*.09s)}
- html:not(.bs-lock) .wd{animation:rise .8s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(.15s + var(--i,0)*.07s)}
- @keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
- .st{animation:twk 2.8s ease-in-out infinite}.s2{animation-delay:1.1s}
- @keyframes twk{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(.7) rotate(25deg);opacity:.6}}
- .knob{animation:ring 2s ease-out infinite}
- @keyframes ring{0%{box-shadow:0 0 0 0 rgba(141,198,63,.65)}100%{box-shadow:0 0 0 18px rgba(141,198,63,0)}}
- .bubs i{position:absolute;bottom:-60px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;opacity:0;border:1.5px solid rgba(59,125,201,.35);background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.9) 0 12%,rgba(188,211,238,.25) 40%,transparent 70%);animation:bub var(--t) linear var(--d) infinite}
- @keyframes bub{0%{transform:translate(0,0);opacity:0}10%{opacity:.9}50%{transform:translate(18px,-300px)}90%{opacity:.6}100%{transform:translate(-10px,-640px);opacity:0}}
- .js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:calc(min(var(--i,0),5)*70ms)}
- .js .rv.in{opacity:1;transform:none}
- .card{transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
- .card:hover{transform:translateY(-6px);box-shadow:0 18px 34px -20px rgba(22,56,95,.5)}
- .pic>svg{transition:transform .45s cubic-bezier(.3,1.5,.5,1)}
- .card:hover .pic>svg{transform:rotate(-7deg) scale(1.08) translateY(-4px)}
- .wish{transition:transform .2s}.wish:active{transform:scale(.85)}.wish[aria-pressed="true"]{animation:pop .4s}
- @keyframes pop{50%{transform:scale(1.4)}}
- .btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 10px 20px -12px rgba(0,0,0,.5)}.btn:active{transform:scale(.97)}
- .cat{transition:transform .35s cubic-bezier(.2,.7,.2,1)}.cat:hover{transform:translateY(-5px)}
- .cat svg{animation:bob 6s ease-in-out infinite}
- @keyframes bob{0%,100%{transform:rotate(8deg) translateY(0)}50%{transform:rotate(4deg) translateY(-12px)}}
- .offer>svg{animation:drift 9s ease-in-out infinite}
- @keyframes drift{50%{transform:translate(-22px,-14px) rotate(-3deg)}}
-}
-/* ===== BLUSKIE LOADER (copy from here) ===== */
-#bs-loader{--w:min(92vw,640px);--t:3.4s;position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:var(--paper);
-  transition:transform .75s cubic-bezier(.7,0,.2,1),visibility 0s .75s}
-#bs-loader::after{content:"";position:absolute;left:0;right:0;bottom:0;height:10px;background:linear-gradient(90deg,var(--green-deep),var(--green))}
-#bs-loader.done{transform:translateY(-100%);visibility:hidden}
-.bs-stage{position:relative;width:var(--w);aspect-ratio:700/380}
-.bs-art{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.bs-word{position:absolute;left:9%;top:36%;font:400 calc(var(--w)*.205)/1 "Lilita One","Arial Rounded MT Bold",Impact,sans-serif;
-  letter-spacing:.01em;white-space:nowrap;margin:0}
-.bs-word span{display:block}
-.bs-dirty{color:transparent;background:
-  radial-gradient(circle at 12% 55%,var(--grime-dark) 0 5%,transparent 6%),
-  radial-gradient(circle at 34% 30%,var(--grime-dark) 0 4%,transparent 5%),
-  radial-gradient(circle at 58% 68%,var(--grime-dark) 0 6%,transparent 7%),
-  radial-gradient(circle at 81% 40%,var(--grime-dark) 0 4%,transparent 5%),
-  var(--grime);-webkit-background-clip:text;background-clip:text}
-.bs-clean{position:absolute;inset:0;color:var(--blue);text-shadow:.035em .04em 0 var(--blue-soft);clip-path:inset(-10% 100% -10% 0)}
-.bs-front{position:absolute;top:-8%;bottom:-8%;left:0;width:.07em;border-radius:99px;opacity:0;
-  background:linear-gradient(var(--green),#fff 50%,var(--green));box-shadow:0 0 18px 4px rgba(141,198,63,.55)}
-.bs-tag{position:absolute;left:12.5%;top:70%;display:flex;gap:.9em;align-items:center;font:800 calc(var(--w)*.04)/1 "Nunito",system-ui,sans-serif;letter-spacing:.14em;margin:0}
-.bs-tag i{width:2px;height:1.3em;background:var(--ink);opacity:.85}
-.bs-tag b{font-weight:800;color:var(--idle)}
-.bs-swoosh{opacity:0}
-.sp{transform-box:fill-box;transform-origin:center;opacity:0}
-.bs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bluskie | Cleaning products and services</title>
+  <meta name="description" content="Factory-direct cleaning products, machines and services for homes and businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@400;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FAF8F5;
+      --surface: #fff;
+      --blue: #3B7DC9;
+      --brand: #2A64A8;
+      --on-brand: #fff;
+      --blue-soft: #BCD3EE;
+      --wash: #EAF2FB;
+      --gwash: #E4F2CF;
+      --green: #8DC63F;
+      --green-deep: #2E7A34;
+      --ink: #15202B;
+      --muted: #55636F;
+      --line: #E4DFD7;
+      --deep: #16385F;
+      --idle: #A4ADB5;
+      --grime: #C3CAD1;
+      --grime-dark: #8E979F;
+      box-sizing: border-box;
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px)
+    }
 
-#bs-loader.play .bs-clean{animation:bsReveal var(--t) cubic-bezier(.55,.1,.3,1) infinite}
-#bs-loader.play .bs-front{animation:bsFront var(--t) cubic-bezier(.55,.1,.3,1) infinite}
-#bs-loader.play .bs-swoosh{animation:bsSwoosh var(--t) ease-in-out infinite}
-#bs-loader.play .bs-draw{animation:bsDraw var(--t) cubic-bezier(.55,.1,.3,1) infinite}
-#bs-loader.play .sp{animation:bsSpark var(--t) ease-out infinite}
-#bs-loader.play .sp2{animation-delay:.12s}
-#bs-loader.play .w1{animation:bsW1 var(--t) linear infinite}
-#bs-loader.play .w2{animation:bsW2 var(--t) linear infinite}
-#bs-loader.play .w3{animation:bsW3 var(--t) linear infinite}
+    @media (prefers-color-scheme:dark) {
+      :root:not([data-theme="light"]) {
+        --paper: #0E1822;
+        --surface: #152331;
+        --blue: #5B9BE6;
+        --brand: #5B9BE6;
+        --on-brand: #0E1822;
+        --blue-soft: #1E3A5C;
+        --wash: #14283B;
+        --gwash: #1B2E17;
+        --ink: #E8EEF3;
+        --muted: #9AA8B4;
+        --line: #243443;
+        --deep: #0B2340;
+        --idle: #5A6772;
+        --grime: #33414D;
+        --grime-dark: #232F39
+      }
+    }
 
-@keyframes bsReveal{0%{clip-path:inset(-10% 100% -10% 0);opacity:1}52%,88%{clip-path:inset(-10% 0 -10% 0);opacity:1}100%{clip-path:inset(-10% 0 -10% 0);opacity:0}}
-@keyframes bsFront{0%{left:0;opacity:0}4%{opacity:1}50%{left:100%;opacity:1}54%,100%{left:100%;opacity:0}}
-@keyframes bsSwoosh{0%,3%{opacity:0}6%,88%{opacity:1}100%{opacity:0}}
-@keyframes bsDraw{0%,3%{stroke-dashoffset:1000}55%,100%{stroke-dashoffset:0}}
-@keyframes bsSpark{0%,52%{opacity:0;transform:scale(0) rotate(-40deg)}60%{opacity:1;transform:scale(1.25) rotate(0)}66%{transform:scale(1)}76%{transform:scale(.8)}86%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1)}}
-@keyframes bsW1{0%,6%{color:var(--idle)}12%,90%{color:var(--ink)}100%{color:var(--idle)}}
-@keyframes bsW2{0%,54%{color:var(--idle)}60%,90%{color:var(--ink)}100%{color:var(--idle)}}
-@keyframes bsW3{0%,86%{color:var(--idle)}92%,98%{color:var(--ink)}100%{color:var(--idle)}}
+    :root[data-theme="dark"] {
+      --paper: #0E1822;
+      --surface: #152331;
+      --blue: #5B9BE6;
+      --brand: #5B9BE6;
+      --on-brand: #0E1822;
+      --blue-soft: #1E3A5C;
+      --wash: #14283B;
+      --gwash: #1B2E17;
+      --ink: #E8EEF3;
+      --muted: #9AA8B4;
+      --line: #243443;
+      --deep: #0B2340;
+      --idle: #5A6772;
+      --grime: #33414D;
+      --grime-dark: #232F39
+    }
 
-@media (prefers-reduced-motion:reduce){
-  #bs-loader.play *{animation:none!important}
-  .bs-clean{clip-path:none}.bs-swoosh{opacity:1}.bs-draw{stroke-dashoffset:0}.sp{opacity:1}.bs-front{display:none}
-  .bs-tag b{color:var(--ink)}#bs-loader{transition:opacity .3s,visibility 0s .3s}#bs-loader.done{transform:none;opacity:0}
-}
-/* ===== END LOADER ===== */
-</style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: inherit
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 7rem)
+    }
+
+    html.bs-lock {
+      overflow: hidden
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 400 1rem/1.6 Nunito, system-ui, sans-serif
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0 0 auto;
+      height: env(safe-area-inset-top, 0px);
+      background: var(--paper);
+      z-index: 50
+    }
+
+    a {
+      color: inherit
+    }
+
+    h1,
+    h2,
+    h3 {
+      font-family: "Lilita One", "Arial Rounded MT Bold", Impact, sans-serif;
+      font-weight: 400;
+      line-height: 1.08;
+      margin: 0
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 3px
+    }
+
+    .wrap {
+      width: min(1180px, 100% - 2rem);
+      margin-inline: auto
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: .8rem 1.4rem;
+      border-radius: 999px;
+      font: 800 1rem Nunito, sans-serif;
+      text-decoration: none;
+      border: 2px solid transparent;
+      cursor: pointer
+    }
+
+    .btn-g {
+      background: var(--green);
+      color: #15301A
+    }
+
+    .btn-o {
+      border-color: var(--brand);
+      color: var(--brand)
+    }
+
+    .btn-b {
+      background: var(--brand);
+      color: var(--on-brand)
+    }
+
+    .top {
+      background: var(--deep);
+      color: #EAF2FB;
+      font-size: .85rem;
+      font-weight: 800
+    }
+
+    .top .wrap {
+      display: flex;
+      justify-content: space-between;
+      gap: .3rem 1.5rem;
+      flex-wrap: wrap;
+      padding: .5rem 0
+    }
+
+    .bar {
+      position: sticky;
+      top: env(safe-area-inset-top, 0px);
+      z-index: 40;
+      background: var(--paper);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .bar>.wrap {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: .7rem 0
+    }
+
+    .logo {
+      font: 400 1.9rem/1 "Lilita One", sans-serif;
+      color: var(--blue);
+      text-shadow: .05em .06em 0 var(--blue-soft);
+      text-decoration: none;
+      white-space: nowrap
+    }
+
+    .search {
+      flex: 1;
+      display: flex;
+      min-width: 0;
+      border: 2px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      overflow: hidden
+    }
+
+    .search input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: transparent;
+      padding: .65rem 1rem;
+      font: inherit;
+      color: inherit
+    }
+
+    .search button {
+      border: 0;
+      background: var(--brand);
+      color: var(--on-brand);
+      font: 800 .95rem Nunito, sans-serif;
+      padding: 0 1.3rem;
+      cursor: pointer
+    }
+
+    .acts {
+      display: flex;
+      gap: .2rem
+    }
+
+    .ic {
+      border: 0;
+      background: transparent;
+      font: 800 .95rem Nunito, sans-serif;
+      color: inherit;
+      padding: .55rem .8rem;
+      border-radius: 999px;
+      cursor: pointer;
+      text-decoration: none
+    }
+
+    .ic:hover {
+      background: var(--wash)
+    }
+
+    .ic b {
+      background: var(--green);
+      color: #15301A;
+      border-radius: 99px;
+      padding: 0 .5rem;
+      margin-left: .3rem;
+      font-size: .82rem
+    }
+
+    .menu {
+      border-top: 1px solid var(--line)
+    }
+
+    .menu .wrap {
+      display: flex;
+      gap: .2rem;
+      overflow-x: auto;
+      padding: .3rem 0
+    }
+
+    .menu a {
+      padding: .5rem .9rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      white-space: nowrap
+    }
+
+    .menu a:hover {
+      background: var(--wash)
+    }
+
+    .hero {
+      padding: clamp(2rem, 6vw, 4.5rem) 0
+    }
+
+    .hero .wrap {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: center
+    }
+
+    .hero h1 {
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      max-width: 14ch
+    }
+
+    .hero .lead {
+      max-width: 46ch;
+      color: var(--muted);
+      font-size: 1.1rem;
+      margin: 1.1rem 0 1.7rem
+    }
+
+    .cta {
+      display: flex;
+      gap: .8rem;
+      flex-wrap: wrap
+    }
+
+    .cmp {
+      position: relative;
+      aspect-ratio: 5/4;
+      border-radius: 36px;
+      overflow: hidden;
+      border: 4px solid var(--surface);
+      box-shadow: 0 24px 50px -24px rgba(36, 87, 143, .55);
+      --p: 50%
+    }
+
+    .lay {
+      position: absolute;
+      inset: 0
+    }
+
+    .after {
+      background: radial-gradient(circle at 72% 22%, rgba(255, 255, 255, .65), transparent 38%), linear-gradient(rgba(255, 255, 255, .28) 2px, transparent 2px) 0 0/100% 33.333%, linear-gradient(90deg, rgba(255, 255, 255, .28) 2px, transparent 2px) 0 0/25% 100%, linear-gradient(135deg, #66A8EC, #2F72BC)
+    }
+
+    .before {
+      clip-path: inset(0 calc(100% - var(--p)) 0 0);
+      background: radial-gradient(ellipse 22% 14% at 18% 22%, #ECF0F3 0 55%, transparent), radial-gradient(ellipse 18% 12% at 62% 30%, #E3E9EE 0 55%, transparent), radial-gradient(ellipse 26% 16% at 40% 68%, #ECF0F3 0 55%, transparent), radial-gradient(ellipse 16% 12% at 84% 74%, #E3E9EE 0 55%, transparent), radial-gradient(ellipse 14% 10% at 10% 84%, #ECF0F3 0 55%, transparent), linear-gradient(rgba(0, 0, 0, .2) 2px, transparent 2px) 0 0/100% 33.333%, linear-gradient(90deg, rgba(0, 0, 0, .2) 2px, transparent 2px) 0 0/25% 100%, linear-gradient(135deg, #8DA2B6, #6F879D)
+    }
+
+    .st {
+      position: absolute;
+      fill: #fff
+    }
+
+    .s1 {
+      width: 52px;
+      right: 14%;
+      top: 12%
+    }
+
+    .s2 {
+      width: 28px;
+      right: 30%;
+      top: 30%
+    }
+
+    .line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--p);
+      width: 4px;
+      margin-left: -2px;
+      background: linear-gradient(var(--green), #fff, var(--green));
+      box-shadow: 0 0 16px 3px rgba(141, 198, 63, .6)
+    }
+
+    .knob {
+      position: absolute;
+      top: 50%;
+      left: var(--p);
+      width: 46px;
+      height: 46px;
+      margin: -23px 0 0 -23px;
+      border-radius: 50%;
+      background: var(--green);
+      color: #15301A;
+      display: grid;
+      place-items: center;
+      font-weight: 800
+    }
+
+    .cmp input {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: ew-resize;
+      margin: 0
+    }
+
+    .cmp:focus-within {
+      outline: 3px solid var(--blue);
+      outline-offset: 4px
+    }
+
+    .tag {
+      position: absolute;
+      bottom: 1rem;
+      padding: .2rem .8rem;
+      border-radius: 99px;
+      background: rgba(21, 32, 43, .72);
+      color: #fff;
+      font-size: .85rem;
+      font-weight: 800
+    }
+
+    .tag.l {
+      left: 1rem
+    }
+
+    .tag.r {
+      right: 1rem
+    }
+
+    .cap {
+      margin: .7rem .5rem 0;
+      color: var(--muted);
+      font-size: .92rem;
+      text-align: center
+    }
+
+    .trust {
+      border-block: 1px solid var(--line);
+      background: var(--surface)
+    }
+
+    .trust ul {
+      list-style: none;
+      margin: 0;
+      padding: 1rem 0;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: .7rem 1.5rem
+    }
+
+    .trust li {
+      font-weight: 800;
+      display: flex;
+      gap: .6rem;
+      align-items: center
+    }
+
+    .trust li::before {
+      content: "";
+      flex: none;
+      width: .8rem;
+      height: .8rem;
+      background: var(--green);
+      clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%)
+    }
+
+    .sec {
+      padding: clamp(2.5rem, 6vw, 4.5rem) 0
+    }
+
+    .sec h2 {
+      font-size: clamp(1.9rem, 4vw, 2.7rem)
+    }
+
+    .sec-h {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.6rem
+    }
+
+    .more {
+      font-weight: 800;
+      color: var(--brand)
+    }
+
+    .cats {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 1rem
+    }
+
+    .cat {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 1.6rem;
+      min-height: 190px;
+      border-radius: 24px;
+      text-decoration: none
+    }
+
+    .cat h3 {
+      font-size: 1.7rem
+    }
+
+    .cat p {
+      margin: .3rem 0 0;
+      max-width: 32ch
+    }
+
+    .cat.big {
+      grid-row: span 2;
+      border-radius: 40px;
+      background: var(--deep);
+      color: #fff
+    }
+
+    .cat.big h3 {
+      font-size: 2.3rem
+    }
+
+    .cat.mid {
+      background: var(--wash)
+    }
+
+    .cat.low {
+      background: var(--gwash)
+    }
+
+    .cat svg {
+      position: absolute;
+      right: 8%;
+      top: 8%;
+      width: 34%;
+      max-width: 170px;
+      aspect-ratio: 100/130;
+      height: auto;
+      transform: rotate(8deg)
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+      gap: 1.1rem
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column
+    }
+
+    .pic {
+      position: relative;
+      display: grid;
+      place-items: center;
+      aspect-ratio: 1;
+      background: var(--wash)
+    }
+
+    .pic>svg {
+      width: 44%;
+      aspect-ratio: 100/130;
+      height: auto
+    }
+
+    .off {
+      position: absolute;
+      left: .8rem;
+      top: .8rem;
+      background: var(--green);
+      color: #15301A;
+      font-weight: 800;
+      font-size: .85rem;
+      padding: .1rem .65rem;
+      border-radius: 99px
+    }
+
+    .off.new {
+      background: var(--brand);
+      color: var(--on-brand)
+    }
+
+    .wish {
+      position: absolute;
+      right: .6rem;
+      top: .6rem;
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 50%;
+      border: 0;
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      font-size: 1.1rem
+    }
+
+    .wish[aria-pressed="true"] {
+      color: #D6406A
+    }
+
+    .bd {
+      padding: 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: .35rem;
+      flex: 1
+    }
+
+    .nm {
+      font: 800 1rem/1.3 Nunito, sans-serif
+    }
+
+    .nm a {
+      text-decoration: none
+    }
+
+    .nm a:hover {
+      text-decoration: underline
+    }
+
+    .sz {
+      color: var(--muted);
+      font-size: .9rem
+    }
+
+    .pr {
+      display: flex;
+      align-items: baseline;
+      gap: .5rem;
+      margin: auto 0 .5rem;
+      padding-top: .4rem
+    }
+
+    .pr b {
+      font-size: 1.3rem
+    }
+
+    .pr s {
+      color: var(--muted)
+    }
+
+    .offer {
+      position: relative;
+      overflow: hidden;
+      background: var(--deep);
+      color: #fff;
+      border-radius: 40px;
+      padding: clamp(1.6rem, 5vw, 3.5rem);
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 2rem;
+      align-items: center
+    }
+
+    .offer h2 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      max-width: 16ch
+    }
+
+    .offer p {
+      max-width: 44ch;
+      opacity: .88
+    }
+
+    .clock {
+      display: flex;
+      gap: .6rem;
+      margin: 1.3rem 0
+    }
+
+    .clock div {
+      background: rgba(255, 255, 255, .1);
+      border-radius: 16px;
+      padding: .6rem 0;
+      text-align: center;
+      width: 4.4rem
+    }
+
+    .clock b {
+      display: block;
+      font: 400 1.9rem/1 "Lilita One", sans-serif
+    }
+
+    .clock span {
+      font-size: .8rem;
+      opacity: .8
+    }
+
+    .big-price {
+      position: relative;
+      text-align: center
+    }
+
+    .big-price b {
+      font: 400 clamp(3rem, 7vw, 4.6rem)/1 "Lilita One", sans-serif;
+      color: var(--green)
+    }
+
+    .big-price s {
+      display: block;
+      opacity: .7
+    }
+
+    .offer>svg {
+      position: absolute;
+      right: -60px;
+      bottom: -70px;
+      width: 420px;
+      opacity: .16;
+      pointer-events: none
+    }
+
+    .svc {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: start
+    }
+
+    .svc p {
+      color: var(--muted);
+      max-width: 42ch;
+      margin: 1rem 0 1.5rem
+    }
+
+    .svc dl {
+      margin: 0
+    }
+
+    .svc dt {
+      font: 400 1.45rem/1.2 "Lilita One", sans-serif;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--line)
+    }
+
+    .svc dd {
+      margin: .3rem 0 1.2rem;
+      color: var(--muted)
+    }
+
+    .why {
+      background: var(--wash)
+    }
+
+    .why .list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.8rem 3rem
+    }
+
+    .why h3 {
+      font-size: 1.4rem
+    }
+
+    .why p {
+      margin: .4rem 0 0;
+      color: var(--muted);
+      max-width: 40ch
+    }
+
+    footer {
+      background: var(--deep);
+      color: #EAF2FB;
+      padding: 3rem 0 1.5rem
+    }
+
+    footer a {
+      text-decoration: none;
+      opacity: .9
+    }
+
+    footer a:hover {
+      text-decoration: underline
+    }
+
+    .fg {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1.3fr;
+      gap: 2rem
+    }
+
+    footer h3 {
+      font: 800 1rem Nunito, sans-serif;
+      margin-bottom: .7rem
+    }
+
+    footer ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: .4rem
+    }
+
+    footer address {
+      font-style: normal;
+      display: grid;
+      gap: .4rem
+    }
+
+    .news {
+      display: flex;
+      gap: .5rem;
+      margin-top: 1rem;
+      max-width: 380px
+    }
+
+    .news input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      border-radius: 99px;
+      padding: .7rem 1rem;
+      font: inherit
+    }
+
+    .fine {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid rgba(255, 255, 255, .18);
+      font-size: .88rem;
+      opacity: .85
+    }
+
+    @media (max-width:860px) {
+
+      .hero .wrap,
+      .svc,
+      .offer {
+        grid-template-columns: 1fr
+      }
+
+      .cats {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto
+      }
+
+      .cat.big {
+        grid-row: auto;
+        min-height: 260px
+      }
+
+      .fg {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .why .list {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media (max-width:620px) {
+      .bar>.wrap {
+        flex-wrap: wrap
+      }
+
+      .search {
+        order: 3;
+        flex-basis: 100%
+      }
+
+      .acts {
+        margin-left: auto
+      }
+
+      .logo {
+        font-size: 1.6rem
+      }
+
+      .fg {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden
+    }
+
+    .hero .wrap {
+      position: relative;
+      z-index: 1
+    }
+
+    .bubs {
+      position: absolute;
+      inset: 0;
+      pointer-events: none
+    }
+
+    .bar {
+      transition: box-shadow .3s
+    }
+
+    .bar.stuck {
+      box-shadow: 0 10px 24px -18px rgba(0, 0, 0, .4)
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+
+      html.bs-lock .hi,
+      html.bs-lock .wd {
+        opacity: 0
+      }
+
+      .wd {
+        display: inline-block;
+        opacity: 0
+      }
+
+      html:not(.bs-lock) .hi {
+        animation: rise .9s cubic-bezier(.2, .7, .2, 1) both;
+        animation-delay: calc(.2s + var(--i, 0)*.09s)
+      }
+
+      html:not(.bs-lock) .wd {
+        animation: rise .8s cubic-bezier(.2, .7, .2, 1) both;
+        animation-delay: calc(.15s + var(--i, 0)*.07s)
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(28px)
+        }
+
+        to {
+          opacity: 1;
+          transform: none
+        }
+      }
+
+      .st {
+        animation: twk 2.8s ease-in-out infinite
+      }
+
+      .s2 {
+        animation-delay: 1.1s
+      }
+
+      @keyframes twk {
+
+        0%,
+        100% {
+          transform: scale(1) rotate(0);
+          opacity: 1
+        }
+
+        50% {
+          transform: scale(.7) rotate(25deg);
+          opacity: .6
+        }
+      }
+
+      .knob {
+        animation: ring 2s ease-out infinite
+      }
+
+      @keyframes ring {
+        0% {
+          box-shadow: 0 0 0 0 rgba(141, 198, 63, .65)
+        }
+
+        100% {
+          box-shadow: 0 0 0 18px rgba(141, 198, 63, 0)
+        }
+      }
+
+      .bubs i {
+        position: absolute;
+        bottom: -60px;
+        left: var(--x);
+        width: var(--s);
+        height: var(--s);
+        border-radius: 50%;
+        opacity: 0;
+        border: 1.5px solid rgba(59, 125, 201, .35);
+        background: radial-gradient(circle at 30% 28%, rgba(255, 255, 255, .9) 0 12%, rgba(188, 211, 238, .25) 40%, transparent 70%);
+        animation: bub var(--t) linear var(--d) infinite
+      }
+
+      @keyframes bub {
+        0% {
+          transform: translate(0, 0);
+          opacity: 0
+        }
+
+        10% {
+          opacity: .9
+        }
+
+        50% {
+          transform: translate(18px, -300px)
+        }
+
+        90% {
+          opacity: .6
+        }
+
+        100% {
+          transform: translate(-10px, -640px);
+          opacity: 0
+        }
+      }
+
+      .js .rv {
+        opacity: 0;
+        transform: translateY(24px);
+        transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1);
+        transition-delay: calc(min(var(--i, 0), 5)*70ms)
+      }
+
+      .js .rv.in {
+        opacity: 1;
+        transform: none
+      }
+
+      .card {
+        transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s
+      }
+
+      .card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 34px -20px rgba(22, 56, 95, .5)
+      }
+
+      .pic>svg {
+        transition: transform .45s cubic-bezier(.3, 1.5, .5, 1)
+      }
+
+      .card:hover .pic>svg {
+        transform: rotate(-7deg) scale(1.08) translateY(-4px)
+      }
+
+      .wish {
+        transition: transform .2s
+      }
+
+      .wish:active {
+        transform: scale(.85)
+      }
+
+      .wish[aria-pressed="true"] {
+        animation: pop .4s
+      }
+
+      @keyframes pop {
+        50% {
+          transform: scale(1.4)
+        }
+      }
+
+      .btn {
+        transition: transform .2s, box-shadow .2s
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px -12px rgba(0, 0, 0, .5)
+      }
+
+      .btn:active {
+        transform: scale(.97)
+      }
+
+      .cat {
+        transition: transform .35s cubic-bezier(.2, .7, .2, 1)
+      }
+
+      .cat:hover {
+        transform: translateY(-5px)
+      }
+
+      .cat svg {
+        animation: bob 6s ease-in-out infinite
+      }
+
+      @keyframes bob {
+
+        0%,
+        100% {
+          transform: rotate(8deg) translateY(0)
+        }
+
+        50% {
+          transform: rotate(4deg) translateY(-12px)
+        }
+      }
+
+      .offer>svg {
+        animation: drift 9s ease-in-out infinite
+      }
+
+      @keyframes drift {
+        50% {
+          transform: translate(-22px, -14px) rotate(-3deg)
+        }
+      }
+    }
+
+    :root {
+      --logo: url(data:image/webp;base64,UklGRuwyAABXRUJQVlA4IOAyAABQ5ACdASowAlIBPlUokUWjoqGUSg04OAVEsbd5SjvewQ16NlscEwJ42waP4L+v9t7HvmT8z/g/2//vfvo2T+/f339Z/339vPmp3Udl+btzp/4/7t7Rv9h+sn+G+FH6Y/9HuE/qJ/yP8j+RndJ/dr1If0n/Lft37uv/c9cv+L/2n45fIZ/df+B1vHoUftj6df7q/Dr+6P7k+1X//+zq6S/rb/nv7B3Q/7H+x9UH7Z9o/jKvp9rWpf8n/EX8D8ufjp/Yd+vyC/3Pyq+Aj8k/pP+M/Mv8wORqAF+ef2r/h/4v93f9L8Vn5H/I9IP4j/XewB+sf/L5Gv8T/3PYF/n/+R/8v+W94T/a/+3nv+xP/j7iH8//wP/b7K5gCRPQ8q9Dyr0PKsewym6Gt8q9Dyr0PKvQ8q9Dyr0PKvQ6vSSfXyqF0EsDOT34S3yr0PKvQ8q9Dyr0KccCKUuTOMs2Nx5kjdpeC1cdzu3n9e8bY7LFHDrZ8nAcscByxwHLHAcsb/YZhSe8I8n+55YVqoNz8rsIUjQzpxWVWg5lAEO4Ap0y0QZC5LfKvQ8q9Dyr0PKvQ8k3r56H5fAZYyI9NrlWtKvG0q8bSrxtKvG0q8aJiIce4rsMJnl+WWBo3eb3QkT0PKvQ8q9Dyr0PKvQ8q9D5LWdPZZ3X201r4AYuqQgwiKcByxwHLHAcscByxwHLHAcsS4Ro2dAjf7Luf3bBxVvJ5mG9iEwFjLycOe47eoAnEiymxpOFpTKYlZd/yepGKql2ZKwrqLZOgfBRLFAg7lmJJOc7lq+viRALdfBUPX88zWt3M+GNG8tyrujBWMNca+AlTv+JHNE+WwFNYb27FS3pHnw8Y3ANE1VrPNIKiUZHNlTjPrVSwqcFf8aYxJbAgFsPV0UHSeJNVCSPaYz7dA9qL+ewLb49n+cc2v7aMyIEiRadgDYV6p3Oa7TZPOnNe3y5XBpW7mhMeIINZECbXkBQnIiCRDoC3PBfUP+nG0okMHffvOzaVQJL+wCVkoDuEr6OWmnWKqeP4iXHPGj7BqE/aBZVodzgeCkASUrWSnPe6rlPxBJgHkCbVy8Su5pz4taOGPc/XioA9fM9/OwxQfyLjRoxHkNIfWeFamny7vmNBVKu6kvE1OKaFd7Tus/h6Y7reOo9Wj4g7ovf2hT5+uvz98g7t+EEAKmy6tHAEYm7TZkeaq/kKaGn+88ZCjyt+lOrYTl0hyCAHBr/AmYKE8Zyh1rBC75o+u5OSJJ3KvZ6QV2gufaU8uN8zBsPFkYXVcjB88nYSEOKjaIe6jC8z9p1xgX5qrdCe5RgSpOk1GwFhiBTfFFtZl7s4KLCf6DnaaQk8CfHBZVTq+/qL6nq7ePgPT2dnU4BhdXfUFd/EHACXjpWh4DJvMr4Yvj3l35U2jMdxJ+r/3XznKz54OtkEc2nbX7+kPYVJ1St7zJbXqalRm+20+XAYP3gobc9T3iFM89pRTWlah0ghy1D6cnZeXv3xV4X3rl2rGHXBKvZwMnutQE2BGXJ1b0SVLNzd0phurYXyNSpNsccRurnA79lLKACgoIm6Yx3d3qop3A5ZdiItCmmrCN8g1l2afsueIiefFgSY/tmLPvM/7iAN8T61wpk4c4B3IPX1pcVD6e4202RxkEFn8qOoEVwVaeh1ntdXdn5NFU6SGe+FG2v/0e4OyOsQQxSopjmDkF5XHlRHS5Ayakjl2tom5vTXyVc0/1M1cbBAtifI9qF90mCSfuyV2oAakZevRw2L+s9lyJYRF4UwDfpwDNnpny/h6P6qkh6macwasqy9BJLuaKO/HUYlfhG8XfBRncfJ4FDqfSpw/JhISCOrj26+feZrKCfQE8iPJ87Ozv/tPd/Bp6+XeRNuheeRtQW/8Zr7vyXhbszN9sLuZRae8mYV8BMjuSKwhO0mA5u8bG0BzLymZ4nyxOa8soK7D0EqFL1P6whPi+LMwDmNUoatkd/2bkOzCyxpeRnzwixhDX9O6cE0S+MtWYrCgtpkXwooETUTYGxWkzfdCc5gvgCcd13nGXI9lobA84nhH/4Y6slfFTW9H+gP+IZXA1PGngnra2uUt15gV5PIiB0ZSWXG0q8bSrxtKvG0q8bSrNR4WLdOSuNJKm95/Y1nOggWWDfMAqmnWRf9jbTeA5Y4DljgOWOA5Y3uG+Riv4+C//3cXdaX6vZ//xe3+L49TApaNibX/+nIzosGDaVeNpV4A85+gH4hJTFu7knWpWgjXCvExHT819pJ/JyYoP5IshQW2yyeTM83Ulc9sbMfxr3/8syifxq8PbX3w0ff1Lenyr0PKvQ8rOKqNrYDzHSzxuy/hLvBsP0ol3WXcdxp9TdkRwivMTd/0Us1/frDLVHaSag0cttZnIMjRPnJ1X4T0/t/+JCJlpAsZY0YCW+Veh5jueD6Al3hUa+2rGPTL626TDSxAiW7WK/Wo9VbeA5Y4DgwAD+/2pgADZq4dP0SUNygBeX2iTOZmVhtGRs+XoicccIH5mHyz8Xa1PWqZcAAAAItEDIy5a5P+OmmBjfSJGlHRPvTZKBoyG3D3nDMQ2R/mJrg/NDhfM70Zzc+6fiu5gJTKPrsrvdRClLZuMFLuy1xoA0gLX25LexHnvbBbSg3xJtqqsSF8AAF2HVbJZOz4kFhkFkaSyD9N942y0/lniM60RmRsYE0eEUdlYkMAW02NxWMTazghdSjLygCNWYzj7+XXAx+7Wiu2R4btn/fwtn5nw05q3pWxfRHn/h//vvxzMxd7BXRRS190M9UQTDxMIPH9J/8rCC/ET7jerdoPvmiHLl2U8Sfy8Yx+D/PFnk0qVFDJRjnPPx4g1x4+NPmlQROAlBoD18SVKQG3YB455uyRbwW0lXqe8CXMosY7htC0OFv2oRjBtWCuZodWct33ROoSWT+hI6lQkHEQzzkKxYGyW4l2VnX9q8Zd4jBM2t2f1pM9CR+XHf4pa8yR9vBwyaEEIg3STx32G0NvVNyatCVcvGsJ5oSMsfwBd9AH5Nj4ulus/E8kAAAHrgRVDfXWw9uEs7bpwFeCk3lZ2m2sO5bBhxFApf7+3ybJOUB62YIPUVAdpLUkco4SnWxXfxXIpxvyKEr/16m2itcs23XTIzzjw/Dx0yQ4KmNXwmPnLiaz67A66vIf5TLR8D1tMbezIQopXVEzZOcTFDVp72iup168Tgah/BQHEECrwxqXbGmw3/s4NytG6BgT/Iswf2IBleUwpp02Qv03pDav2wwZKNdDuGah6bZdDGgpojhoUTdBhlXGAFq7Sdr7oW1IJx4DrtRpjmNd3CVWP3Aiaeu61oIM6s9VVB3a70J+/1nBo3aAojRrRATLTkFCRLxAG0PwHSfhYkuAAAI6sOmLl2ltxSUc8ONG2Kgbbyo1PUJKunRMj4oxA4iZLCrbffgV5BnzKtUWXOd1FdtJK9F5h1uVeXgC5q6spWS1ycd3T19NW9d6TWUnzv8E4YU7Nn5yAAAAIzu6/BS6qHjs0McbuYCgRJ7bsRR2yzfrBnlEALx0XhO3l8nlAqCRLVMdsqstfGlACxN1I/6IXvswfDU47YrTcPnN2jxQvW7hN0k3GWUvWKRrLhOnfYzmZocBYrTxs/hBOxmYGsY490gawAEk0TYZ8Rcfnzan3cNXQ4XyHVaqiYiiJacc6vyfSOs3ZCqVDLGN/KIkAAAAAPCB6jDJpfTbtLavI/X3Ckv8MPuahXeryUSY2JmWNz7NjjLDBjSP1W6W054u79c5MPYDqbUhIWeiKeta/p47Icew2C7sV1U3tR0a/7OzKpvIy6qn2bGZ+jNxjVB/wwvcrbHVAeblQyxBCylMqUGKSoapFtWBjuC9GSO0pd4uZxKlpFfvTPKTHMYSvjIAACQhYLKVA8NtbFfBszHeoZec8IeADKUeL5AeVeE2sB42uU5EGXdia+tgF1uBSe78cnR66YcolXVNdHiwhsvEAnMVR0KdCFZuOM0OqcEHOq4reFaL51pCKp2wk5mQrhnqDrDsHpDzXnxFgNZhnR7Nei+kEkQrLaf742lRk4AdV8+vu4GnyzgJV10P2Ces3XBFpgdEcUmoVuozKyPVvDbZhbyXXmfVeZbiEWmMIlkTLZ2izl4z/g/DvGhMSYZef4JzZqCVIr2TR3ZeDcstvKavHf8GW5AvMc1agbGtEdcixIFgQCjLTT0/g15necoDLYkiVef9BTS3DNbYxsGhrHLuVZPcWaBKBVTTh2m2Ue4Wb1NA0VD+9pvhy4+g20H+QsgWkBXRN6DWj9bWzo5NNVZoZ7YTZZN/3XdJ1S+DqGr873bxLETvUC6UZWpG115eMT480ZS4RRwysBr/35gdkLyNs5zzkCAvj17gSA4pJ3Zu898bP/NflkXGTxOLSknTkP+3NJ2RPWwm5k8kw6quFh/sKW0aJapotbxxwe6nzYBXsPZ3Ce25Wp2B8cPwt1SckNuUjTT+dRhbs08voD9SFOVPw+Psr5PWvZqyI3o/Gua3DVoNLM++TQdbxNlw97WtVaQF/5qq2sEGeullGEQsXF875HQsocPGav18K12/9jEcL0iePpgHPUTFjtq3i1eO5sh/2VBt0Q6DGhwWd0YvGBBb0xGtCPQ7a/RIx7WWR5j91fcKgXeLU1BmhTkE0Kwfs5XMqU70lZmEGbWHWe0yLhf3FJ9VuRNXNN8CcM/RBPHOrSSV61AtA2wCcyNNj2AlCqVnsuYkpSkEX6b/THQ0wExDg0twSuzGz9Ko3e7/8JQM6Bx5fk1ruCEa36/lIjMVbUbB/nasBF0tFgyl9ZikOauEBwW+91oLD+IU/bhNK8vSX5M99w3duF3puA9IXafFWKFA5wxm6MHCpwRt9Q6/kYhjvXfU/bEFpHSROrfyv07+kpFxSuc5NlnfJET25FZgN2ymVEvYVLpynb+e8A/TbqqUgYle1zPOFAXeYIwkjQkgCwKF/O5Pkkm8sSOBhS2T5QotrV7tJdfII2buWg6780R0Z4SWPKb6rNDlHnsEadxYF4DPMkmh4eNG7/e3j13/igx3Vi0LEWQYf8KufD4LfAmI/zeCkC/FrNhGKO/96lO0KQ5OKMTKi0ueOe5+9DJaSCm3eTBTZyHI/k6dXNFLepoDH+63IJr2fPmCooRv4OqWrAkTlH+kB5pWf/HEvr4RPR+w86GBbgH39INr45+ckTtRWH1FGW7caockwI43ddm8Ht0s6Mu52t2yv46JTiqhm2cTyapBtpm7V3JbIkVGBZRMXG8hInoZsIoOO8Qb7XiWMUcB0klpUoQu/yAtwKwsV9JdxADd7fi8j84vkE/liAOaddbfTiFyRKnYR5b2YK5nNqJDNao8YBVVMqzS5OOTcaOeF7mroHihNet9PBLwiE0hA/EtORO9m9jdV/8ziGxGvaBfpK0NM8kpD9+km5ztnvEnO3Ev8NFeCvBXQFuOKdAFXCtxtuftDTof1mDGXLpR+dcrFDC5AaZmf7tZOw/8hgQNBRAlIxcQfAuEpZwmAaMc5e1azrRioH5Vd6bjZptcJmqBODPAm9EXRdWfQy8sk+OEvmgar0jg9o1KLc69Zv2WmUHhdMJefB4mBd47ADOFVHsISYGyiStHRivc3WmROKVsUEUkbY+SCK4bjcqF8w8MHUVlC2jOOKDlOTT3eONc5poC4UC8YqGRFh7YS76UlND3KI7uwiriwB+PNXzcyleUrNb/WjjavNdBZg6gYRVzqorcxY79sUG2tI+42DvaXFHL43X438aB+gpxDu7jejzvj4xAZSaA2BmWE3gmI2ef28VH7VMsbF831Gt49SoUWlFsmXOPzrC0Pz1rgypJz1xXIlgMpr60Nuoj/y4jvKAPdfSVi5x1WMnjzJK1oJjoXo4qd6Mqb9XBYABGem7pLmd36XZ8qSVfTAdYPNDztWjv0a2is5/2ds3lFiMeJOlezgiYqR/8WabJcpzJuLxUXQaTji6G+cCNOJWQKAU/xz6Md7gGcnWcnS29yf5AoF2EhHaQkGyHi0DXwlGB4DGs+3Ega9m/uXr+mPjq0MOEbHwa1ovE7goozuMrzKLXGT4sBz2tuUKAXm+lY4FJVSgvEGGpuHOQ34BERAEg4Az3sZai+fiCvxhIhz4jqP+LCiHTFsyZuGmYeMIw3GwjxSYgVQCKSVPv8X2LXAiBW0Zr6UdyPZlbfRotDV4HeSnZRgVxKNzBovWd8EelyFNP4Mm++Jrx7kgDdNUP0jX8Ql7tzG7dhbmvt2pguUFOKlaFaOKj/rz0sNyvllcQYmT2uHYi97rUyrqI1VGPWr9wB++n3IEMWRr/5umjghFj/K7cEf5F9BmqDJGYdgS0dT4+ljgIhO0G8evC32e8XYCNh2Q2INIyFyOzedMQKaSFhGR3WfCiRSN0uM9OJlI0gK/SIwy3j9EmjmD2mjg2E9xsJdJIjSz6PuAEj/cq2nYidrj+JCg950X+IRk+GRiC07fccjQEeOKIJY58WGKFwuM8YXXPfPLmLvrfNrfXIW4cWDrisAWyi+Uag6oJmCDZnIwt82bC6WGkwmwAsd9byN5tKR1/WR8P+hCr0HaGcFuepA8BXX//7r4y5g9ZfNv1Gw7hgyJGP9aKECQqtXsa/8Y+xKVnXgPAtbJqT35CoUz4DKP3y4ySF6LXtXvwJM7Vq4UOEOhwNl8d0v3BCm2i6eM93wlTGz39q4n+DWF9rUNs9oUShZFnJjjD3ErUJs+nJAZN7aXtPywdDD96xremIVNKBdCDBukYmEi0+rcndr9n1QsAIUGjRqzk4YVaykX59hfFX0D7lcZHrStG3BB5W8ComvSgQ8uxBq7rkjUq68BHrQ+MAsiQHet2w9+oNy1zbxjvHbq8yITfhRjtO8gruiKmWsKTLfuC1Glo0YZ/pxG0LHC52Ld0FTPf1ooUkJRCiYHbQ9lMG45lKzXwDwMe23drxc/Ox1PSilnhZAKaWKyRthE//fqi4YJB6JLoKWGLlbFLVV+vXOqc8L+An+Szscumoxg0BeWDzCeQp/XOz5bGXCsU+nnR5tAqhfn8dUhzyXyUGzHiKBWJmdq7B9UQn75GCC4zEy0a5SCvCaXxHZkR+RBX1hiuTg3JOPflVcJ2FG43sCEkgMuw1kFImbW/Q0pTnr0hI5szORvPjHtv0O/PNaeRlwJGs7I+wWcYo/j8SPP3QX/rpcwXGVf8cBnKhIVaqCi3T+pcEZKeUqGVn0WWxXdILMfwJ+I3AHIjIrJN+npl3tsfcUTQwKsGceOAHXGwHfKSiGhr5qIyLXCyfMEB1HpeBb/YvHUft69SSAFdM6RPTSt2Qb7vs1iaMVuWdGndFve21WKCukEL6APLodkxOfnzPtD3WEPRs+jeh9RvEv8QwVa6tZ6sPMHBCaNR5lyepE+zbNqGrB+YNNhlAHjw3S65jrExNIHssbLDzOot3OpCApH4Mi5EAmMlOwRzlWxAbaxPvGAcM26kjJctd9djrEVs904iC8J3gDtIQJUy/EZxR7G11srJLjS11Mzy7d7J/uep/6Sh2oDDUACzWt1sZwIZIDXtZ6XukxLwfT1kpIDS/N8+PSlX945BX5saglCHF2nVdYyFWzdc//uhu+56HSBgNQFF9Ynv4glB+gBDwCBCrNPKbDzbjqcoVwzcyOW27deaczZNQKtPtjSHdnX0uKpcqvsHy+DFxrCLoWAkp0b9V7utSG81rQKPiXH8TZhAgRAuyjvEFzWydx0SI6CUsdPn8mp3xYQBkjjQJQizHJ8axRoLFDGB36KZnRk/v8jWuKNGW9TNDXgMSHILAKjh93+kz3sqAJEYIAfirVF1EMdhBkeYCUzeSAE4lcDRCzz3nbkK0IjWX8kTWr6dQSX0Errzix8oID7mktZY37ygu1d3/Smhr7r/gQqh39uAzcn+8HrhQCrB1DCjPerGCEbV0SVuzfRpVtMM+kluLrkO5IislPsPMj41urbBBahghlMYvMpjC0Wuc1YLlwrOR40R/qMWkzLAgvegP2TFHjivJIaD95scvHcWrHQfD5U40r7sVf5U4PJi3Diz/uzyCm0jo0ayfYkyE7bBl8EothNDJNo+RFfPmA3bDcU1Yaalr1GwEplZ73+iXg3RWYf9baB5Pd7ensLFakV12BkCUTbKa1nIHrwG8awry8SxFJLIRupiahJxnI5qW4DYiwkLvgMpiixzIx35HtEuOD+HrnhsZkWK+rztU4lc5raVUa4qXkGwrHub7jMiPArag22KQE46Q9PweEtnjw6D7vKZ5pYHsQ3i0flWLljRn6k9Q8yUdqXUDa5ZbNBsSfdmYVg44S4jN/7LJtKZslr00p5RoxStSBjnQL7cJ3YFWlddTrH0u/GQzFI56O983LxELpNYRZdBMszW51K55Pl5gz+I6sWRPK+oJaeLecwfBvM403gC8S9kcE9cqzV38G/8UP5Z759okdA/H4cQFBUoKhqWg4cJh/WfnADjW3ct/gyIe2hTuoARM1D8majlrjVnnWnsA84lYdmmmwjW1KtSKjb3p7innNdVwd6gt4rFTLcGbzGGoQRAu+NG+pvQCF1GLv/FTXppPg1iuf+nhTfPltAwLnwuOea3NZyjPsewK3WR4mvC6fDDV9M/VFtGNIJz1e6RRclhJm+uz8lowMS5HdJZwoP9L3zYvGABVoG6sdzrAHW1al231WI6qVo+jS4ikrfTD2IV/iKqF5DkHsReuOgQnIeOGy+H0SsVw9ARbs0PWiwQTYwWX3UE8AkUfEEc4LLoAdUcuU4oa+eYOcT69eUyFCbNW5oNdfUu9W5rDzvvsDaSZJ7w9yeYe75mLhCfeDwGJvRKaLuZTGJTwFCJdT/nY5pgmCB2AjIh2IWJ5uAfiRUCz5NrzOsDfsW1B6bdTAVZOpOiYUNvDAR7w7carF29mbv8Pymg5IvVEUxmb5pgtoNR26dYQYEBiM+XQhn7q8VCrJ1tfs+FRDWpVOyLJKAGqtt2GwYlB8SS3tL6NWj67aRQ6C2HU8gFOsDjb/CGTB/+S6QODcHH7q6U2EZfOFYc1QsGumapZHoOaQxVh+4if6eGy1ReFI6D3JohTSFO3ktfMLyN31cSw+V61HquvXbVVoASUSs9UvLO+J3Zp0UkpArnuwUYfGvX9DUERn/4vLFYwYP6MBXPlR9GmkZyrJRVE7PKPf20sJoxWmzEuqwTRF9NDJ21rAtORcCmyP9/C53XtdQ/GfHw8Yn1S/Lcc8t0K2aEbVCbmyJs709jLYNnwCVxACYS8dd8M9P1gWvUKZHqoizeRNnA5ITA/y5klYHZ83bueOUIqCLZm+G/huJ4UjbcMUI7Vb+YLdJN6bP6DuXZtIbaSjCXk0B2m5BRuG1ybDUvvz4UCYnZrQ7zMVEUkWePo0hXUU2Iaiogrx1HRimGk6w0nSvfeWwX4+fJoelDpw61CP/Ggz8Fj7e3xvsXv1jBBZXSD+NXQHf46FZbuttr6KrxL+9F7PswOXrtTLquARK+vTAwsvs0ynfk4IH/QD+18t8ciILH/VP/fOPUZa1M2uh6UA+6ml+f62CNyeGFjevtHIh8hj1oB/mwULiYOV/avgl6tgW1uxP40G8Vdq84Q9mUpAe+slPvjB02Rzzdbn/3/WW28/oabOr/cKBlne18Xgyx/z5JB2PrU8+fKjf1SI7RmDxUCL6w08FDsuL2ALgT3qz6m2Y66gOVs2LAXG1Hy5XCSOxKjD96TFoRUWYsUy0Ic/kB2LlYgktgEO6m7Tw5avMACFXhVD8n1DqVTYKHiT4RuH4QlCN+i0OQpzywQQe5mk4ZmPRDN37S5Kamr4U/pO5LAE7yHwxZE2dhKv3cv3tqYuv0Co2+KYOq6fIozff1S3duarXKi7oLSDqo3y8ArfyIbzaaLPoaRiY0rY5Q8oJ11Z5lydecL2wtUOY1aRRDsVkuVY25fcu/Mu3UY3z6uC9et6lTUXEWJ+BApzChHUO05j0oz40Rsf+CCMunuSLqRvv893gZ6RlNaU9zTaid2r913qc9EmpKobVFhh9g5fW2vz9hnAbKfx6gBDj9b55bk2dDU9pMKJFAz/Zin0h9FKQoGQJTshCsiHJDrhXsuAiFQNOhVegmc3dQXME6LREDaIe2sBHYqEpGdAG+889izqvp+UO3Qx2in9V+z8C102g42KY+jpzJgGPXTv1jm/KijsB3xQ+sie66fpzoYvjKFSeTcO4Ivsp4+ch46MEHbZUKUIGoguRCJu8TVb1F0hvm7XM8YkOXZIL8GdG5jmzTyawRIGitDBahy1LTb0gHLC3q++yb+TccaK0gPrM9u+FOgSe5bU5Ovi9s+i+6BRWuXUG3ynwb0S0rE/Oonxr2xm7xG8O3S1SLSko+vKzUxUv2h8BOERn1hGyCQW2cHJH8vt+Ib0A1eo1fXQptdzGz+xkEUWj935x9GZKEiuJyJUHVRC7zcLP0onAJnZFrMLc9Q82aiqJL3ZVsCUZOI+WSQVsHHLipCXRsZtuPcw6KROVWyJ787enLK+IR6yA7j5iAz+c/gBs+ECx1+TRcsGmFqJA3HI2ehdO5CRHAQoVVeFq74wuXqw9Z4P9SqNALMk9UsgmNcqpvMwaGnNmlZ6UHHGc/LaYFClce2RTAaoeGVc8fec/CFi1Ww4NK97sf4T1Z0V+qoMZ7upH+36kTqsbmHJqv5YQsu5IaYwfFsnr9a6lWhlDZDXt5s/O40Ta3uaYVUwS1JzLKnpIKlknI7R7XFWXZMi34+8h5sSucgCh5OiioH/ir+DZMLJvuYHrtEk0n6nbZ6QNAPq2lcscrj3mbwgoGC8gjuGL4A9v+geAqidix54CYbqKciGdUoAdIegGW3AsAa7I7BkHDcACzaqW7VTpswxwy3o6oY7ETpIMcYC6hBYLtw1AiHXU2CigMcdiKAKQNj1+h9yVY239gWkHxyM4b3fSCqsBTV22CYmmUj2Caq7DSuHfzkKwNIiz6aPPUDfKIz1N2Ih6lXqoyzaJtMuHYuhBNdRup0dyX5x+KALrd7nHnxDSvZG8U5H02HJJh0VQLzcgYAHSZHqCZlEr3T8dXs3Ztpk7msbMkcfa14pA+ZpKoQZQVrL8Y8FuhS+P2HGv7klvq1xUCa3NgyJOB57LqD7mGke28agCTrffznaOcqmGyXE9v0BVyylScvZt6Cu8NsX9Miu23YIczQTg7R5ohFlJhYRmMFL0usGR97yiu7ga9XF4ntqER+og1UUE1Rkx1uDzLuPxzWPfo/8ftn5aeQvmAoOaKW1qmfok684te6OCI4R190CVcTVwvhK73VQ/TlAyxj7okQELifWxeko0lSHn/C4t9dhPYIXfde8dQv/9L7CCGkorFa08DH06qUdWtG8DQnT1QDCYngiSOEXgyDnvwjMxZpn4sHeECs8nt/tkX+9ZdHk7YnZ3/69ydprmb/eHd4inhNzRs2lWH5Tr8LV6HHXQSdhUOzD+CuscbMXsZd+pRURRYznf7jfwdewIM/idByHzRtTx9XJJXaJldTdjhHBdl/4FKbX6N4eV/ZexCFStfqtHd1FutihF/GrhnYdPY/q/yJ0XJjV2yiVYmo8vXHQAN7T7Ei2wHsRK52Ajd7RzPUqjNzjs/hMkQrFaBB4uTOhiOgZ6VHLi6Zz038yIhTGk8AW4baHWcwr3mkk9DYlogWYYguI51elDENDWOpWG7Dwvd4AtSiyFuRhk380QgN9Z2DOy2XH5ZDR2EscWRmdcKPt5i/iecfqQ+h0pxtt7/kLdSa6d9p+hcOp6a+9peS8rwctfB+KIS6q0PJ1IzdiIltOEM+rnF+JOcF5pfyXjWkc71f0IfHJawVBb9s02nAE/MgaNkvRZwJFvaXgJnIkcwvvBHkpKPVyaj3/Tn+DCAEKdun95FM/sqC30hgJ2j3zYw3KjN2NxCZ6qs90NCsZnPOL6H8pnfzn/vLh9tF2wqsutvOGGJQb82Kr5D/NQAUrdzCvuPyiTGDt/WQI/c+uNdx0orMlVeKHEETVPhxbzYgtEQ5FCfft9Q58g/R30tM8wOowi2YzybF6kvN+OQtiNhuCyyxer4/mtfDQ+GuDDrvFafxR/gtR2y/xF5bMo3xl7+HLF5jl2Xd6b8cDvjaw6igaDTYNA+4H/gbR1FvPxuV2IMOkz98iIy4yTZXAeB+dzvCEPOeUQxaI0rdAfPucQCo6cu3/rYdPUSd2scKEL2bfT4MXGOgP/chlAAtzsQ/eY/kfH/xDwvYzJjP2maYhF/nmz/1L+Y4//4eDplOSOHVz2L2xYG/a2L9GeosWKyhlGHQ+1uPocw/bd2EO3Kv+6IvaxXVVV/Hh3yc34A9KELz7mbqH7jAP0EAZ2BTc3EidpELNK6B2K7cNY25JG0TGjXDivt+meiAaZyD2/lkA6woUbcw34brrtqG0miwt0O/nSpO4A2vvVnYiqH/7PAi2fAE0DtAkk0TTC23nebSmOFXioqjvkD0n+PBPrTKNDSlJTveiI2/WcSwc/RSNX+PbIG+XTAX1Il6J/PxCso5gR4OG8aYRmdhgQbdc/2UruycLbRUKhtOHnFTQrU/JyxKI1I6rj1r1yklRNCT2pUxLNUOmcEUeyo/hOTq1nBzYuT3T7Xgof48ofBXySKv4zUijRLNsXAu+QCj2Ww8dC7K1rwfKmkX2enMLod/9iaKtlqyaP9nJ0Ww1Y4ale6ZpDx/s4ix5ZxkEeDrN/fbwwW+4Q19IFKhbPAQd1mWREkOEl07+TyHeXWoL5jTDm+SPqIyjayDfq50mP0jSxqdB53LUtfijeAcuZ1SfcruWdVFuGf0rlGSsUkRpvPB0x8fFMD5mPqDROCQKs69hUlQTS51pFr6mk2MFdQOZZ/HojPPt1JMlQ9c2gH+a3o3KngNfa/rZmE04YKEIEPyrT8ySO+m2DKTdR56n0RKzHStrjGNoFILJLAf8qb1QArczp+JvwzaK5EmifEJRWsF4502B2njqiJoRzT+aUYd1q9/5xOXb0gyrnWzlBlpsKcyhzVOAgXVUJEByuV7pdLN8dKJysyVq+rfzojqgs/IuANrnqxTA/+2P2NIKF/IIZoRU2OdBsnFSxLZ/lZ2VgNFJuym1ZvdrQrRG/yFR0Hi/8TpUuQk+A7bJbBU7ZSJFivrL5lg7uICjw8P+D//f51vxIl/FXEoWqPfBxosNCojc9289MRvSAfbuq/GLsPKwQnmS1xvQUR8Un4shA4VEUkZZwbIir/oMGVy/UU97dr9BSDXTOrgdNCdj478OMcGyRBRafG3la/EIwg29l96JwaBMi1VASKEnYwtG69btFbLz/qR7e9dkU0Wlc/VVu9ylc8A+kWaCstHqjEk9j4jYN4zUe+rIoxJ3p5k+aJm6ankfnhcb89cp3c0syyj0BaJ39QBuSdkNpYu0ywWYlZn+VZohF2fJWrR998jbNKcWbUahrGG6Rq9J/4KPkDMyXAS1by9/fFjiI+beHA/dIj9awAtayh2VsyMgZynTZ6n2uZ1/S8dqJQBttyk6QhQsKKvLlYwTvKBEUrKdezLkRJKcvXMZ9fpsu+ZJF7T9FTRtEyrBiKpDBpGfvaUINoKy03agpcZoFM9B4mGwpWLA2NKAae+Kp/q6k2ACAK3/jx/l3A/jEzOgbHmOHhqxbzk6wEJFqrLJFk57k4OKeOqpGCEzKT64uQdcEj+cJzswAJIq/xgxedG8fjcouHjgjxLiU0CNLIsi3OCYQzY4IVqW46/XwxrXmPYBkhcFC8Aj8jyzEW7rPHkZmY6wY1OFrUo7uFn8lzst2uDgD6JrE/1f5qssepLwBlMFI5fI7RYlG3/7X94u0TnqVRtyQcIIMXc/xLG1i8LgRIcDiMLgGZxdffqe4ATZaPovzNN4vldIC5X6HYgfa6H6zB7/ikSdKwwdQHiYO+QWHn5Ocd1EP/0biaRv+HvI57uwwZV7QoH8Zu5/b3fQgaek0/IHCH+16GdxH54oi567AKMEH7ZYfEJ1LPFoi+ClCAsK8nyeaxiaWa7Ht4CXCLtIx/ctrwqs/dKY7/rcHws6EkpwfA0q1E88+bsC4fbZIXqTJyYEdPlMPioyLB2gGZXPz+Xl9Y77cCHetk5FokVb8hA2biuVssQxXgVfwSKlqIa7WDP/YVgD6Vugf8v95gq0rOm8HtOZyOXMB/851JVWvqqMoE3Nj5y6qeX/N1RuxXGp85X2o8k4tLt6ul0RkW8LTSGEx59/kNPL10Y/iyJ1BzAPTd39Rmz7abpa/toVM85PBddphJXeMjUHKmwNgrU0DaMnMx5dHgYWQBSWY8DPWR9IHDz+MmmM+Y9lNpMuLD0gIaOgsJdt9gCU6+H7FTh3a5wl9tpxWe20CmPzTq7J3XJ3CGXF8+fLzN1avI9lFVDJgofDOJ/zi9BnOIXPaJRbk5ApvOm9XFkel29pEUoIYOor2ifhJJq01OHDQYrCQ3Qk9Pspwx3mxPEO5yajGWIbCpX62SLkC4pxRnWuOTEZZKjSPasqk1//OTbbbn+Tm56vmCg7OjdcKqJF3KRX2ji2CB1pu8VOveFqRuOsrxwbhOX1PH/lkqaRxV4qETJ/Dh/gTAVelc7BKKfD7ZrCnVhDqW6M4zgS77o1Ehc6PxcQwvu23OPg81Z1aJO8kNuiAgeTDXjb/MUPxCGH2gV9M+yEBDMXJ/9/VAw+1itXY/5MaO2iB14Zt6Xyo7Pp2NRnl9ybtnUzmlSXXedMzQr5ByIPKvu3G4YAPna4AAAA4OfNIEd4XO5Nwpw2+4Fr3bSdhHs4MlwEhB7GSOm5OdtGmN3VpMdEd5TESv0iUfvsc04tGBPxkH7gV7Q8N13bdYiABYQnl5rLRS1xmk0ZjvDHySq9ayVrTS1u/INDjBSnYYsQ7AAhkuoX+m+5iHRrK0MEGAzfFq68/AnyRY3Yr4V96kGb642pJTzIL9XH8ef/OowksS3MU0ApSIsAvZfCiC9/FDpEbagVAUoIkg5VDQKv5qT2McnD+ixl5KGYxdjVlRSdNUyCsy7ZESQeje+pS3q/vCW0iB7CLd34/E0AvFcwow0NKl4X8PSXd7sQpoKeTzQ1TEcTjTmyHrWSuxaR0ujRxHZ0AXivl4hDrt7wTaOcXtVem3Hw8DuJXT7XEkzHHC1/fIOuZSgnSCtg57HuDkF6lbUl7MzueGCd4AAACykN3aPp407FXU2bCXNqByvc5D4nvgwkjf0f+aYBLoNBocsXFP1t/tQh1ytJP1jplS34lDtGYD3HGTFyNgzGIPwj1rUu3CxoxwF2Ovo8dubwleZqhlcUqxtwzeo/pCxHtjWBw29DsepfuSZLANkVi5p961/lnTAEwZliCfY2NZHoINRwTbMq0xeTmoi6+SVfgTw0cIVGnVQ4i+YQXLZpbP1rfIPQAoqClpuaGrRZbyqcqjK+lJ8Ejbljmxz8pyL+DekpIjNIUmEC3FAAF3PFYEbE1m53VmJ0XgNPKGTdyMOHyYDtMg/jWH3v4Zd4DmQsSNcEkzBV9i/Vc/KJ9wtAgR9J0ULMYZ0YFzExmT6VFEZqJGMEv9xQmU8jNShgnnG2UIEFzD/+/gXqKXgkckVx6FUaP3x6FIrPKbK4DLQGKNgIRX7AeHcUwrn2dThqyUeYIXVP7nxaHgydR8Jb5RJMHXPHOhAAAOxg42+5fB2ocIkIPaOkSSM8alJYBxuULapFIKwPjV89moA3ay7lxwdbNa9HiOlhc7WkGtTnzO4tCGt2z+LVHgCbWHiDcL736udKzp00Sb3EeKdQOyzOynZ5Mw2qZrowFSXkiW802cDpPCLlsqkXwvzatkiFuInB21/kX3eW2deMODAfTSdNEm9xFo4THXi7nPeXDtIUfecakiw11PG/HEoWHqw6onC1IHngrnrn4nr6EicE58O3jV2rwdp0HtmFUYv75fQDkG+wrsWjt92l15TfoH/eGL1akJnpMuBMGGPHKjAfCoSe1wKXe1W9LfEUwniURxkdoZ/A2Yj7HmZva2tMK3xMZGtO0zF9JiCSjtmZc9+1M5aIbQo82hA8TVm7drjmMpbOhYc4okicUHn+gdba+3j2ko7wIpQmFQNNVfjqu4CPqviMxZ86wPHy/UWB/2FTNTH9X6tJ7Zf9uruf1V0aKiOievmqEOlVqaE9fFMS2XFadxytAr1ervwByJ8uEMeuW//Cq2t025g1BF42sTfiUGFf9Y0DkpLIcb7OwkYT6vsARMJPuCRx++ncfNNTbA9Whfn0AaecBB29GFVxyiGLGgYaJZTLiLQDtbgDIU+Ee2BBfapRiRRA5K3k/2l+XADQMPUMaglV3uV4TCYRfgs544OpBV0cT28LUhtn7cVQs/YCZ+7oJIm/+rkSAcVaJkALz78nH4l5O7VjswEi3hD7qNmGT2rk1iTev6l+o4GJso6tJqukbgSpZbspJoKCeYB7Da+YqEOroDEBzuC1/iP5vUcjZ9/2/flMtALuttN/AAAAAiP82I9raUDH3Kg9AV1pjSNMTV94BTlv+3FzT7g9PT/kbfZYvFK2Bee7KTB7/2bo+gNG0gfMuBzXdQR5hp5CcLkStqdmtvktsXf8I9YQg/ryLgpujGCfSWFmsxB2YlMD2yfYeQzu0y9GnJtDXNIntBMmXDqCxCj7y7hN0oIZ/c1nt0yTasm0kSH803GmkRXuKrSRn0RW8zAxnNnWoBsjB71KAY/mFIggwnmFJU/hhYHWrVaYaM9zt7UaiYyd3Jw3miOYD0ByweXUlWtx1hu2mSniFYlO7TE7TnZ9xaKVpZpNd/QY6cmqeR3+wgFE4+e5DLDubAWzySA0YlL4LuPJ5S2Lyu6ExVytG6az1TDC+sK5Y8HrhMKene/OSnsHB/U5gp3ywxrZtMAWApl6XRlRLq90Ddem9jpqm3S7qFSUFb9RbpvP7UgrPYUjs3ExvKr1pfHSpauxAz7h+yFOPJNPx6YNk3ZTKr+l0HY9dNTz2qreiv8ntP1YurkmuhubfBYDr/DjH0lwCGcJrZN6SoUni93L98Mmd/4rOhOR6l0zieyYHQXm9uQZPmJDW1gaO76Bn7tAYGY0ttiegA9nqKA2j2Qrym+22ShZCoy9WRJKYI4hiN5xEPLEL3BldL85gTRgKuZ5vQ/EZTf4yYIM4N64ZEUHmpJKldvcAGJa/dBBvvRCWY8sR63oF2pUIluAxMPSs8KytiqxXjTZLGCaqh4xrWdcGWdTxUE5bhRkXWUCdpAohkRyKHH2yzktEd+K05XFRr0s1GFVFmMfAV21EEXoAninIEhj7t2laLY99gRmjLAH4bos9UPVemPYJ4Rgm/zADE9WaBpS2AAAAAb0LJtBD7KLNdzPlJpDX/VoTEzF1gp6BbEinA7e4TRPA1eKEeSmb/h1/J++Q3hArcAko+vlI1widfIv+RiWW8czQAuAMplCosGD/OcLY517iQEMdbDSswx8Z6X43otgm3KftHpyXsOW8wcY+AAAAAAA);
+      --ar: 1.6568
+    }
+
+    .lg {
+      display: block;
+      height: var(--h, 44px);
+      width: calc(var(--h, 44px)*var(--ar));
+      padding: 5px 10px;
+      box-sizing: content-box;
+      background-color: #fff;
+      background-image: var(--logo);
+      background-origin: content-box;
+      background-clip: padding-box;
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      border-radius: 14px;
+      box-shadow: 0 0 0 1px var(--line)
+    }
+
+    .lgi {
+      background-image: var(--logo);
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center
+    }
+
+    .logo {
+      display: block;
+      line-height: 0;
+      text-shadow: none
+    }
+
+    .bar .lg {
+      --h: 40px
+    }
+
+    footer .lg {
+      --h: 52px;
+      margin-bottom: 1rem
+    }
+
+    .menu a[aria-current="page"] {
+      background: var(--wash);
+      color: var(--brand)
+    }
+
+    .pg {
+      padding: clamp(1.8rem, 5vw, 3.5rem) 0 clamp(2.5rem, 6vw, 4.5rem)
+    }
+
+    .pg h1 {
+      font-size: clamp(2.2rem, 5vw, 3.4rem)
+    }
+
+    .crumb {
+      color: var(--muted);
+      margin: .4rem 0 1.6rem
+    }
+
+    .crumb a {
+      color: var(--brand);
+      font-weight: 800
+    }
+
+    .tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .7rem 1rem;
+      align-items: center;
+      margin: 1.4rem 0 .8rem
+    }
+
+    .chip {
+      border: 2px solid var(--line);
+      background: var(--surface);
+      color: inherit;
+      border-radius: 99px;
+      padding: .45rem 1rem;
+      font: 800 .92rem Nunito, sans-serif;
+      cursor: pointer
+    }
+
+    .chip[aria-pressed="true"] {
+      background: var(--brand);
+      color: var(--on-brand);
+      border-color: var(--brand)
+    }
+
+    select,
+    .fld {
+      border: 2px solid var(--line);
+      border-radius: 14px;
+      background: var(--surface);
+      color: inherit;
+      padding: .6rem .8rem;
+      font: inherit;
+      width: 100%
+    }
+
+    .tools select {
+      width: auto
+    }
+
+    .empty {
+      text-align: center;
+      padding: 3rem 1rem;
+      color: var(--muted)
+    }
+
+    .empty h2 {
+      color: var(--ink);
+      margin-bottom: .6rem
+    }
+
+    .empty .btn {
+      margin-top: 1rem
+    }
+
+    .pd {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(1.5rem, 4vw, 3.5rem);
+      align-items: start
+    }
+
+    .pd .pic {
+      border-radius: 32px
+    }
+
+    .pd .pic>svg {
+      width: 42%
+    }
+
+    .pd h1 {
+      font-size: clamp(2rem, 4.5vw, 3rem)
+    }
+
+    .big {
+      display: flex;
+      gap: .7rem;
+      align-items: baseline;
+      flex-wrap: wrap;
+      margin: 1rem 0
+    }
+
+    .big b {
+      font: 400 2.4rem/1 "Lilita One", sans-serif;
+      color: var(--brand)
+    }
+
+    .big s {
+      color: var(--muted)
+    }
+
+    .big .off {
+      position: static
+    }
+
+    .qty {
+      display: inline-flex;
+      align-items: center;
+      border: 2px solid var(--line);
+      border-radius: 99px;
+      background: var(--surface)
+    }
+
+    .qty button {
+      width: 2.4rem;
+      height: 2.4rem;
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font: 800 1.2rem Nunito, sans-serif;
+      cursor: pointer;
+      border-radius: 50%
+    }
+
+    .qty span {
+      min-width: 2rem;
+      text-align: center;
+      font-weight: 800
+    }
+
+    .row {
+      display: flex;
+      gap: .8rem;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 1.4rem 0
+    }
+
+    .facts {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: .4rem 1.2rem;
+      margin: 1.6rem 0 0;
+      padding-top: 1.2rem;
+      border-top: 1px solid var(--line)
+    }
+
+    .facts dt {
+      color: var(--muted)
+    }
+
+    .facts dd {
+      margin: 0;
+      font-weight: 800
+    }
+
+    .cart {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 2rem;
+      align-items: start;
+      margin-top: 1.5rem
+    }
+
+    .ci {
+      display: grid;
+      grid-template-columns: 84px 1fr auto auto;
+      gap: 1rem;
+      align-items: center;
+      padding: 1rem 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .th {
+      display: grid;
+      place-items: center;
+      background: var(--wash);
+      border-radius: 16px;
+      aspect-ratio: 1
+    }
+
+    .th svg {
+      width: 44%;
+      aspect-ratio: 100/130;
+      height: auto
+    }
+
+    .rm {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      text-decoration: underline;
+      cursor: pointer;
+      font: inherit;
+      padding: 0
+    }
+
+    .sum {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 1.5rem;
+      position: sticky;
+      top: 8rem
+    }
+
+    .sum div {
+      display: flex;
+      justify-content: space-between;
+      margin: .5rem 0
+    }
+
+    .sum .tot {
+      font-weight: 800;
+      font-size: 1.3rem;
+      border-top: 1px solid var(--line);
+      padding-top: .8rem
+    }
+
+    .form {
+      display: grid;
+      gap: 1rem;
+      max-width: 560px
+    }
+
+    .form label {
+      display: grid;
+      gap: .3rem;
+      font-weight: 800
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem
+    }
+
+    .svcs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin: 1.8rem 0 2.5rem
+    }
+
+    .sc {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: .7rem
+    }
+
+    .sc:nth-child(2) {
+      background: var(--wash)
+    }
+
+    .sc:nth-child(3) {
+      background: var(--gwash)
+    }
+
+    .sc h3 {
+      font-size: 1.5rem
+    }
+
+    .sc p {
+      margin: 0 0 auto;
+      color: var(--muted)
+    }
+
+    .sc .btn {
+      align-self: flex-start
+    }
+
+    .prose {
+      max-width: 62ch
+    }
+
+    .prose p {
+      color: var(--muted)
+    }
+
+    .ct {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(1.5rem, 4vw, 3rem);
+      margin-top: 1.5rem
+    }
+
+    .ct address {
+      font-style: normal;
+      display: grid;
+      gap: .6rem
+    }
+
+    .msg {
+      min-height: 1.5em;
+      font-weight: 800
+    }
+
+    @media (max-width:860px) {
+
+      .pd,
+      .cart,
+      .ct {
+        grid-template-columns: 1fr
+      }
+
+      .sum {
+        position: static
+      }
+    }
+
+    @media (max-width:560px) {
+      .ci {
+        grid-template-columns: 64px 1fr auto
+      }
+
+      .ci>:nth-child(4) {
+        grid-column: 2/-1
+      }
+
+      .two {
+        grid-template-columns: 1fr
+      }
+
+      .bar .lg {
+        --h: 34px
+      }
+    }
+
+    /* ===== BLUSKIE LOADER (copy from here) ===== */
+    #bs-loader {
+      --w: min(92vw, 640px);
+      --t: 3.4s;
+      position: fixed;
+      inset: 0;
+      z-index: 99999;
+      display: grid;
+      place-items: center;
+      background: var(--paper);
+      transition: transform .75s cubic-bezier(.7, 0, .2, 1), visibility 0s .75s
+    }
+
+    #bs-loader::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 10px;
+      background: linear-gradient(90deg, var(--green-deep), var(--green))
+    }
+
+    #bs-loader.done {
+      transform: translateY(-100%);
+      visibility: hidden
+    }
+
+    .bs-stage {
+      position: relative;
+      width: var(--w);
+      aspect-ratio: 700/380
+    }
+
+    .bs-art {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible
+    }
+
+    .bs-word {
+      position: absolute;
+      left: 9%;
+      top: 36%;
+      font: 400 calc(var(--w)*.205)/1 "Lilita One", "Arial Rounded MT Bold", Impact, sans-serif;
+      letter-spacing: .01em;
+      white-space: nowrap;
+      margin: 0
+    }
+
+    .bs-word span {
+      display: block
+    }
+
+    .bs-dirty {
+      color: transparent;
+      background:
+        radial-gradient(circle at 12% 55%, var(--grime-dark) 0 5%, transparent 6%),
+        radial-gradient(circle at 34% 30%, var(--grime-dark) 0 4%, transparent 5%),
+        radial-gradient(circle at 58% 68%, var(--grime-dark) 0 6%, transparent 7%),
+        radial-gradient(circle at 81% 40%, var(--grime-dark) 0 4%, transparent 5%),
+        var(--grime);
+      -webkit-background-clip: text;
+      background-clip: text
+    }
+
+    .bs-clean {
+      position: absolute;
+      inset: 0;
+      color: var(--blue);
+      text-shadow: .035em .04em 0 var(--blue-soft);
+      clip-path: inset(-10% 100% -10% 0)
+    }
+
+    .bs-front {
+      position: absolute;
+      top: -8%;
+      bottom: -8%;
+      left: 0;
+      width: .07em;
+      border-radius: 99px;
+      opacity: 0;
+      background: linear-gradient(var(--green), #fff 50%, var(--green));
+      box-shadow: 0 0 18px 4px rgba(141, 198, 63, .55)
+    }
+
+    .bs-tag {
+      position: absolute;
+      left: 12.5%;
+      top: 70%;
+      display: flex;
+      gap: .9em;
+      align-items: center;
+      font: 800 calc(var(--w)*.04)/1 "Nunito", system-ui, sans-serif;
+      letter-spacing: .14em;
+      margin: 0
+    }
+
+    .bs-tag i {
+      width: 2px;
+      height: 1.3em;
+      background: var(--ink);
+      opacity: .85
+    }
+
+    .bs-tag b {
+      font-weight: 800;
+      color: var(--idle)
+    }
+
+    .bs-swoosh {
+      opacity: 0
+    }
+
+    .sp {
+      transform-box: fill-box;
+      transform-origin: center;
+      opacity: 0
+    }
+
+    .bs-sr {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap
+    }
+
+    #bs-loader.play .bs-clean {
+      animation: bsReveal var(--t) cubic-bezier(.55, .1, .3, 1) infinite
+    }
+
+    #bs-loader.play .bs-front {
+      animation: bsFront var(--t) cubic-bezier(.55, .1, .3, 1) infinite
+    }
+
+    #bs-loader.play .bs-swoosh {
+      animation: bsSwoosh var(--t) ease-in-out infinite
+    }
+
+    #bs-loader.play .bs-draw {
+      animation: bsDraw var(--t) cubic-bezier(.55, .1, .3, 1) infinite
+    }
+
+    #bs-loader.play .sp {
+      animation: bsSpark var(--t) ease-out infinite
+    }
+
+    #bs-loader.play .sp2 {
+      animation-delay: .12s
+    }
+
+    #bs-loader.play .w1 {
+      animation: bsW1 var(--t) linear infinite
+    }
+
+    #bs-loader.play .w2 {
+      animation: bsW2 var(--t) linear infinite
+    }
+
+    #bs-loader.play .w3 {
+      animation: bsW3 var(--t) linear infinite
+    }
+
+    @keyframes bsReveal {
+      0% {
+        clip-path: inset(-10% 100% -10% 0);
+        opacity: 1
+      }
+
+      52%,
+      88% {
+        clip-path: inset(-10% 0 -10% 0);
+        opacity: 1
+      }
+
+      100% {
+        clip-path: inset(-10% 0 -10% 0);
+        opacity: 0
+      }
+    }
+
+    @keyframes bsFront {
+      0% {
+        left: 0;
+        opacity: 0
+      }
+
+      4% {
+        opacity: 1
+      }
+
+      50% {
+        left: 100%;
+        opacity: 1
+      }
+
+      54%,
+      100% {
+        left: 100%;
+        opacity: 0
+      }
+    }
+
+    @keyframes bsSwoosh {
+
+      0%,
+      3% {
+        opacity: 0
+      }
+
+      6%,
+      88% {
+        opacity: 1
+      }
+
+      100% {
+        opacity: 0
+      }
+    }
+
+    @keyframes bsDraw {
+
+      0%,
+      3% {
+        stroke-dashoffset: 1000
+      }
+
+      55%,
+      100% {
+        stroke-dashoffset: 0
+      }
+    }
+
+    @keyframes bsSpark {
+
+      0%,
+      52% {
+        opacity: 0;
+        transform: scale(0) rotate(-40deg)
+      }
+
+      60% {
+        opacity: 1;
+        transform: scale(1.25) rotate(0)
+      }
+
+      66% {
+        transform: scale(1)
+      }
+
+      76% {
+        transform: scale(.8)
+      }
+
+      86% {
+        opacity: 1;
+        transform: scale(1)
+      }
+
+      100% {
+        opacity: 0;
+        transform: scale(1)
+      }
+    }
+
+    @keyframes bsW1 {
+
+      0%,
+      6% {
+        color: var(--idle)
+      }
+
+      12%,
+      90% {
+        color: var(--ink)
+      }
+
+      100% {
+        color: var(--idle)
+      }
+    }
+
+    @keyframes bsW2 {
+
+      0%,
+      54% {
+        color: var(--idle)
+      }
+
+      60%,
+      90% {
+        color: var(--ink)
+      }
+
+      100% {
+        color: var(--idle)
+      }
+    }
+
+    @keyframes bsW3 {
+
+      0%,
+      86% {
+        color: var(--idle)
+      }
+
+      92%,
+      98% {
+        color: var(--ink)
+      }
+
+      100% {
+        color: var(--idle)
+      }
+    }
+
+    @media (prefers-reduced-motion:reduce) {
+      #bs-loader.play * {
+        animation: none !important
+      }
+
+      .bs-clean {
+        clip-path: none
+      }
+
+      .bs-swoosh {
+        opacity: 1
+      }
+
+      .bs-draw {
+        stroke-dashoffset: 0
+      }
+
+      .sp {
+        opacity: 1
+      }
+
+      .bs-front {
+        display: none
+      }
+
+      .bs-tag b {
+        color: var(--ink)
+      }
+
+      #bs-loader {
+        transition: opacity .3s, visibility 0s .3s
+      }
+
+      #bs-loader.done {
+        transform: none;
+        opacity: 0
+      }
+    }
+
+    /* ===== END LOADER ===== */
+  </style>
 </head>
+
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="bt" viewBox="0 0 100 130"><rect x="38" y="4" width="24" height="14" rx="3" fill="#15202B" opacity=".85"/><path d="M40 18h20v10c0 6 18 10 18 26v62a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8V54c0-16 18-20 18-26z" fill="currentColor"/><rect x="29" y="62" width="42" height="42" rx="5" fill="#fff"/><path d="M33 96c14 6 26 2 34-12" stroke="#8DC63F" stroke-width="4" fill="none" stroke-linecap="round"/><text x="50" y="77" text-anchor="middle" font-family="Lilita One,Impact,sans-serif" font-size="12" fill="#3B7DC9">BLU</text><text x="50" y="89" text-anchor="middle" font-family="Lilita One,Impact,sans-serif" font-size="12" fill="#3B7DC9">SKIE</text></symbol>
-<symbol id="sp" viewBox="0 0 24 24"><path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z"/></symbol>
-<symbol id="sw" viewBox="220 95 410 265"><path fill="#8DC63F" d="M445 100C610 112 700 200 615 282C530 355 330 352 222 330C340 336 500 330 565 262C620 200 570 130 445 100Z"/></symbol>
-</defs></svg>
-<div id="bs-loader" class="play" role="status" aria-live="polite" aria-busy="true">
-  <div class="bs-stage">
-    <svg class="bs-art" viewBox="0 0 700 380" aria-hidden="true">
-      <defs>
-        <mask id="bsMask" maskUnits="userSpaceOnUse" x="0" y="0" width="700" height="380">
-          <path class="bs-draw" d="M445 105C600 125 680 215 600 285C530 345 330 345 225 330" fill="none" stroke="#fff" stroke-width="70" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="1000"/>
-        </mask>
-      </defs>
-      <g class="bs-swoosh" mask="url(#bsMask)">
-        <path fill="#8DC63F" d="M445 100C610 112 700 200 615 282C530 355 330 352 222 330C340 336 500 330 565 262C620 200 570 130 445 100Z"/>
-        <path fill="#2E7A34" d="M470 108C590 140 600 205 548 262C490 325 360 334 300 330C400 318 490 290 530 240C570 185 540 135 470 108Z"/>
-      </g>
-      <path class="sp sp1" fill="#8DC63F" d="M405 22 L416 62 L452 72 L416 82 L405 108 L394 82 L358 72 L394 62Z"/>
-      <path class="sp sp2" fill="#8DC63F" d="M492 38 L499 60 L520 66 L499 72 L492 92 L485 72 L464 66 L485 60Z"/>
-    </svg>
-    <h1 class="bs-word" aria-hidden="true">
-      <span class="bs-dirty">BLU SKIE</span>
-      <span class="bs-clean">BLU SKIE</span>
-      <span class="bs-front"></span>
-    </h1>
-    <p class="bs-tag" aria-hidden="true"><b class="w1">CLEAN</b><i></i><b class="w2">SHINE</b><i></i><b class="w3">REPEAT</b></p>
-    <span class="bs-sr">Loading Bluskie</span>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="bt" viewBox="0 0 100 130">
+        <rect x="38" y="4" width="24" height="14" rx="3" fill="#15202B" opacity=".85" />
+        <path d="M40 18h20v10c0 6 18 10 18 26v62a8 8 0 0 1-8 8H30a8 8 0 0 1-8-8V54c0-16 18-20 18-26z"
+          fill="currentColor" />
+        <rect x="29" y="62" width="42" height="42" rx="5" fill="#fff" />
+        <path d="M33 96c14 6 26 2 34-12" stroke="#8DC63F" stroke-width="4" fill="none" stroke-linecap="round" /><text
+          x="50" y="77" text-anchor="middle" font-family="Lilita One,Impact,sans-serif" font-size="12"
+          fill="#3B7DC9">BLU</text><text x="50" y="89" text-anchor="middle" font-family="Lilita One,Impact,sans-serif"
+          font-size="12" fill="#3B7DC9">SKIE</text>
+      </symbol>
+      <symbol id="sp" viewBox="0 0 24 24">
+        <path d="M12 0L14.6 9.4L24 12L14.6 14.6L12 24L9.4 14.6L0 12L9.4 9.4Z" />
+      </symbol>
+      <symbol id="sw" viewBox="220 95 410 265">
+        <path fill="#8DC63F"
+          d="M445 100C610 112 700 200 615 282C530 355 330 352 222 330C340 336 500 330 565 262C620 200 570 130 445 100Z" />
+      </symbol>
+    </defs>
+  </svg>
+  <div id="bs-loader" class="play" role="status" aria-live="polite" aria-busy="true">
+    <div class="bs-stage">
+      <svg class="bs-art" viewBox="0 0 700 380" aria-hidden="true">
+        <defs>
+          <mask id="bsMask" maskUnits="userSpaceOnUse" x="0" y="0" width="700" height="380">
+            <path class="bs-draw" d="M445 105C600 125 680 215 600 285C530 345 330 345 225 330" fill="none" stroke="#fff"
+              stroke-width="70" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="1000" />
+          </mask>
+        </defs>
+        <g class="bs-swoosh" mask="url(#bsMask)">
+          <path fill="#8DC63F"
+            d="M445 100C610 112 700 200 615 282C530 355 330 352 222 330C340 336 500 330 565 262C620 200 570 130 445 100Z" />
+          <path fill="#2E7A34"
+            d="M470 108C590 140 600 205 548 262C490 325 360 334 300 330C400 318 490 290 530 240C570 185 540 135 470 108Z" />
+        </g>
+        <path class="sp sp1" fill="#8DC63F" d="M405 22 L416 62 L452 72 L416 82 L405 108 L394 82 L358 72 L394 62Z" />
+        <path class="sp sp2" fill="#8DC63F" d="M492 38 L499 60 L520 66 L499 72 L492 92 L485 72 L464 66 L485 60Z" />
+      </svg>
+      <h1 class="bs-word" aria-hidden="true">
+        <span class="bs-dirty">BLU SKIE</span>
+        <span class="bs-clean">BLU SKIE</span>
+        <span class="bs-front"></span>
+      </h1>
+      <p class="bs-tag" aria-hidden="true"><b class="w1">CLEAN</b><i></i><b class="w2">SHINE</b><i></i><b
+          class="w3">REPEAT</b></p>
+      <span class="bs-sr">Loading Bluskie</span>
+    </div>
   </div>
-</div>
 
 
-<div class="top"><div class="wrap"><span>Factory-direct prices on cleaning products</span><span>Call +91 8382023885 or +91 6389630574</span></div></div>
-<header class="bar">
- <div class="wrap">
-  <a class="logo" href="#top" aria-label="Bluskie home">BLU SKIE</a>
-  <div class="search" role="search"><input type="search" placeholder="Search cleaners, machines, services" aria-label="Search Bluskie"><button type="button">Search</button></div>
-  <div class="acts"><a class="ic" href="https://bluskie.com/wishlist/">Wishlist</a><a class="ic" href="https://bluskie.com/my-account/">Log in</a><a class="ic" href="https://bluskie.com/cart/">Cart<b id="cn" aria-live="polite">0</b></a></div>
- </div>
- <nav class="menu" aria-label="Main"><div class="wrap"><a href="https://bluskie.com/shop/">Shop</a><a href="https://bluskie.com/product-category/cleaning-products/">Cleaning products</a><a href="https://bluskie.com/product-category/cleaning-machines/">Cleaning machines</a><a href="https://bluskie.com/product-category/cleaning-services/">Cleaning services</a><a href="https://bluskie.com/about-us/">About us</a><a href="https://bluskie.com/contact-us/">Contact us</a></div></nav>
-</header>
-
-<main id="top">
-<section class="hero"><div class="bubs" id="bubs" aria-hidden="true"></div><div class="wrap">
- <div>
-  <h1 id="h1">Hard water stains gone from tanks, taps and tiles</h1>
-  <p class="lead hi" style="--i:6">Cleaners made in our own factory for homes, offices and water tanks, plus a tank cleaning service that comes to you.</p>
-  <div class="cta hi" style="--i:7"><a class="btn btn-g" href="#shop">Shop hard water removers</a><a class="btn btn-o" href="#services">Book tank cleaning</a></div>
- </div>
- <div>
-  <div class="cmp hi" id="cmp" style="--i:3">
-   <div class="lay after"><svg class="st s1" aria-hidden="true"><use href="#sp"/></svg><svg class="st s2" aria-hidden="true"><use href="#sp"/></svg></div>
-   <div class="lay before"></div>
-   <span class="tag l">Before</span><span class="tag r">After</span>
-   <div class="line"></div><div class="knob" aria-hidden="true">&harr;</div>
-   <input type="range" min="0" max="100" value="50" aria-label="Compare a limescale-covered tile before and after cleaning">
+  <div class="top">
+    <div class="wrap"><span>Factory-direct prices on cleaning products</span><span>Call +91 8382023885 or +91
+        6389630574</span></div>
   </div>
-  <p class="cap hi" style="--i:9">Drag to wipe the limescale away.</p>
- </div>
-</div></section>
+  <header class="bar">
+    <div class="wrap">
+      <a class="logo" href="#home" aria-label="Bluskie home"><span class="lg" role="img"
+          aria-label="Bluskie. Clean, shine, repeat."></span></a>
+      <div class="search" role="search"><input type="search" id="q" placeholder="Search cleaners, machines, services"
+          aria-label="Search Bluskie"><button type="button" id="qb">Search</button></div>
+      <div class="acts"><a class="ic" href="#wishlist">Wishlist</a><a class="ic"
+          href="https://bluskie.com/my-account/">Log in</a><a class="ic" href="#cart">Cart<b id="cn"
+            aria-live="polite">0</b></a></div>
+    </div>
+    <nav class="menu" aria-label="Main">
+      <div class="wrap"><a href="#shop">Shop</a><a href="#shop" data-cat="products">Cleaning products</a><a href="#shop"
+          data-cat="machines">Cleaning machines</a><a href="#services">Cleaning services</a><a href="#about">About
+          us</a><a href="#contact">Contact us</a></div>
+    </nav>
+  </header>
 
-<div class="trust"><div class="wrap"><ul><li>Factory-direct prices</li><li>Secure payment with any bank card</li><li>Support 24/7</li><li>For homes and businesses</li></ul></div></div>
+  <main id="top" data-view="home">
+    <section class="hero">
+      <div class="bubs" id="bubs" aria-hidden="true"></div>
+      <div class="wrap">
+        <div>
+          <h1 id="h1">Hard water stains gone from tanks, taps and tiles</h1>
+          <p class="lead hi" style="--i:6">Cleaners made in our own factory for homes, offices and water tanks, plus a
+            tank cleaning service that comes to you.</p>
+          <div class="cta hi" style="--i:7"><a class="btn btn-g" href="#shop">Shop hard water removers</a><a
+              class="btn btn-o" href="#services">Book tank cleaning</a></div>
+        </div>
+        <div>
+          <div class="cmp hi" id="cmp" style="--i:3">
+            <div class="lay after"><svg class="st s1" aria-hidden="true">
+                <use href="#sp" />
+              </svg><svg class="st s2" aria-hidden="true">
+                <use href="#sp" />
+              </svg></div>
+            <div class="lay before"></div>
+            <span class="tag l">Before</span><span class="tag r">After</span>
+            <div class="line"></div>
+            <div class="knob" aria-hidden="true">&harr;</div>
+            <input type="range" min="0" max="100" value="50"
+              aria-label="Compare a limescale-covered tile before and after cleaning">
+          </div>
+          <p class="cap hi" style="--i:9">Drag to wipe the limescale away.</p>
+        </div>
+      </div>
+    </section>
 
-<section class="sec"><div class="wrap">
- <div class="sec-h"><h2>Find what you need to clean</h2></div>
- <div class="cats">
-  <a class="cat big" href="https://bluskie.com/product-category/cleaning-products/"><svg aria-hidden="true"><use href="#bt" style="color:#8DC63F"/></svg><h3>Cleaning products</h3><p>Hard water removers, phenyl, dishwash, handwash, car wash and more.</p></a>
-  <a class="cat mid" href="https://bluskie.com/product-category/cleaning-machines/"><h3>Cleaning machines</h3><p>Vacuum cleaners and pressure washers.</p></a>
-  <a class="cat low" href="https://bluskie.com/product-category/cleaning-services/"><h3>Cleaning services</h3><p>Water tank, sofa and deep home cleaning.</p></a>
- </div>
-</div></section>
+    <div class="trust">
+      <div class="wrap">
+        <ul>
+          <li>Factory-direct prices</li>
+          <li>Secure payment with any bank card</li>
+          <li>Support 24/7</li>
+          <li>For homes and businesses</li>
+        </ul>
+      </div>
+    </div>
 
-<section class="sec" id="shop" style="padding-top:0"><div class="wrap">
- <div class="sec-h"><h2>Popular cleaners</h2><a class="more" href="https://bluskie.com/shop/">See all products</a></div>
- <div class="grid" id="grid"></div>
-</div></section>
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Find what you need to clean</h2>
+        </div>
+        <div class="cats">
+          <a class="cat big" href="#shop" data-cat="products"><svg aria-hidden="true">
+              <use href="#bt" style="color:#8DC63F" />
+            </svg>
+            <h3>Cleaning products</h3>
+            <p>Hard water removers, phenyl, dishwash, handwash, car wash and more.</p>
+          </a>
+          <a class="cat mid" href="#shop" data-cat="machines">
+            <h3>Cleaning machines</h3>
+            <p>Vacuum cleaners and pressure washers.</p>
+          </a>
+          <a class="cat low" href="#services">
+            <h3>Cleaning services</h3>
+            <p>Water tank, sofa and deep home cleaning.</p>
+          </a>
+        </div>
+      </div>
+    </section>
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="offer">
- <svg aria-hidden="true" viewBox="220 95 410 265"><use href="#sw"/></svg>
- <div>
-  <h2>Pipeline and tank cleaner, 12 L, now 40% off</h2>
-  <p>One big pack for blocked pipelines and dirty water tanks. Offer ends in:</p>
-  <div class="clock" id="clock" role="timer" aria-label="Time left on this offer" data-end="2026-12-31T23:59:59+05:30"><div><b id="cd">0</b><span>days</span></div><div><b id="ch">0</b><span>hours</span></div><div><b id="cm">0</b><span>minutes</span></div><div><b id="cs">0</b><span>seconds</span></div></div>
-  <a class="btn btn-g" href="https://bluskie.com/product/blu-skie-pipeline-blockage-cleaner-and-water-tank-cleaner-12-litre-pack/">Buy the 12 L pack</a>
- </div>
- <div class="big-price"><b>₹1,199</b><s>₹2,000</s></div>
-</div></div></section>
+    <section class="sec" id="popular" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Popular cleaners</h2><a class="more" href="#shop">See all products</a>
+        </div>
+        <div class="grid" id="grid"></div>
+      </div>
+    </section>
 
-<section class="sec" id="services"><div class="wrap svc">
- <div><h2>Cleaning services at your place</h2><p>Prefer to hand it over? Our team cleans your water tank, sofas and carpets, and the whole home.</p><a class="btn btn-b" href="tel:+918382023885">Call to book: +91 8382023885</a></div>
- <dl>
-  <dt>Water tank cleaning</dt><dd>We clean and maintain your tank so the water you store stays fresh.</dd>
-  <dt>Sofa and carpet refresh</dt><dd>Upholstery cleaning for sofas, carpets and office chairs.</dd>
-  <dt>Deep home cleaning</dt><dd>Kitchens, bathrooms and every corner, planned around your home.</dd>
- </dl>
-</div></section>
+    <section class="sec" style="padding-top:0">
+      <div class="wrap">
+        <div class="offer">
+          <svg aria-hidden="true" viewBox="220 95 410 265">
+            <use href="#sw" />
+          </svg>
+          <div>
+            <h2>Pipeline and tank cleaner, 12 L, now 40% off</h2>
+            <p>One big pack for blocked pipelines and dirty water tanks. Offer ends in:</p>
+            <div class="clock" id="clock" role="timer" aria-label="Time left on this offer"
+              data-end="2026-12-31T23:59:59+05:30">
+              <div><b id="cd">0</b><span>days</span></div>
+              <div><b id="ch">0</b><span>hours</span></div>
+              <div><b id="cm">0</b><span>minutes</span></div>
+              <div><b id="cs">0</b><span>seconds</span></div>
+            </div>
+            <a class="btn btn-g" href="#product-pipe12">Buy the 12 L pack</a>
+          </div>
+          <div class="big-price"><b>₹1,199</b><s>₹2,000</s></div>
+        </div>
+      </div>
+    </section>
 
-<section class="sec why"><div class="wrap">
- <div class="sec-h"><h2>Why people pick Bluskie</h2></div>
- <div class="list">
-  <div><h3>Cleaners that work hard</h3><p>Strong formulas for scale, grease and stubborn stains.</p></div>
-  <div><h3>Safe for everyday use</h3><p>Eco-friendly formulas made for homes.</p></div>
-  <div><h3>Fair prices</h3><p>We sell direct from our factory to you.</p></div>
-  <div><h3>People who pick up</h3><p>Customer support is available 24/7.</p></div>
- </div>
-</div></section>
-</main>
+    <section class="sec" id="svc-home">
+      <div class="wrap svc">
+        <div>
+          <h2>Cleaning services at your place</h2>
+          <p>Prefer to hand it over? Our team cleans your water tank, sofas and carpets, and the whole home.</p><a
+            class="btn btn-b" href="tel:+918382023885">Call to book: +91 8382023885</a>
+        </div>
+        <dl>
+          <dt>Water tank cleaning</dt>
+          <dd>We clean and maintain your tank so the water you store stays fresh.</dd>
+          <dt>Sofa and carpet refresh</dt>
+          <dd>Upholstery cleaning for sofas, carpets and office chairs.</dd>
+          <dt>Deep home cleaning</dt>
+          <dd>Kitchens, bathrooms and every corner, planned around your home.</dd>
+        </dl>
+      </div>
+    </section>
 
-<footer><div class="wrap">
- <div class="fg">
-  <div><a class="logo" href="#top" style="color:#fff;text-shadow:.05em .06em 0 #2A64A8">BLU SKIE</a><p style="max-width:34ch">Eco-friendly cleaning products and reliable services for safe, hygienic homes.</p>
-   <div class="news"><input type="email" id="em" placeholder="Your email" aria-label="Email for offers"><button class="btn btn-g" type="button" id="nb">Sign up</button></div><p id="nm" role="status" style="min-height:1.5em"></p></div>
-  <div><h3>Quick links</h3><ul><li><a href="https://bluskie.com/">Home</a></li><li><a href="https://bluskie.com/shop/">Shop</a></li><li><a href="https://bluskie.com/about-us/">About us</a></li><li><a href="https://bluskie.com/contact-us/">Contact us</a></li></ul></div>
-  <div><h3>Policies</h3><ul><li><a href="https://bluskie.com/privacy-policy/">Privacy policy</a></li><li><a href="https://bluskie.com/shipping-policy/">Shipping policy</a></li><li><a href="https://bluskie.com/terms-and-conditions/">Terms and conditions</a></li><li><a href="https://bluskie.com/refund-return-policy/">Refund and return policy</a></li></ul></div>
-  <div><h3>Contact</h3><address><span>Village Sariaya, Near Naveen Sabji Mandi Sthal, Khalilabad, Sant Kabir Nagar, Uttar Pradesh 272175</span><a href="tel:+918382023885">+91 8382023885</a><a href="tel:+916389630574">+91 6389630574</a><a href="mailto:epurityindia@gmail.com">epurityindia@gmail.com</a><span><a href="https://www.facebook.com/share/16RwAr3vz5/">Facebook</a>, <a href="https://www.instagram.com/epurity_india">Instagram</a>, <a href="https://youtube.com/@e-purityindia524">YouTube</a></span></address></div>
- </div>
- <p class="fine">© Bluskie 2026. Operated by E-Purity India Home Care Production.</p>
-</div></footer>
+    <section class="sec why">
+      <div class="wrap">
+        <div class="sec-h">
+          <h2>Why people pick Bluskie</h2>
+        </div>
+        <div class="list">
+          <div>
+            <h3>Cleaners that work hard</h3>
+            <p>Strong formulas for scale, grease and stubborn stains.</p>
+          </div>
+          <div>
+            <h3>Safe for everyday use</h3>
+            <p>Eco-friendly formulas made for homes.</p>
+          </div>
+          <div>
+            <h3>Fair prices</h3>
+            <p>We sell direct from our factory to you.</p>
+          </div>
+          <div>
+            <h3>People who pick up</h3>
+            <p>Customer support is available 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<script>
-(function(){
-var L=document.getElementById('bs-loader'),CYC=3400,HOLD=.78,t0=performance.now();
-  var calm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.documentElement.classList.add('bs-lock');
-  function finish(){
-    var el=performance.now()-t0,wait;
-    if(calm){wait=Math.max(0,900-el)}
-    else{var k=Math.max(0,Math.ceil((el-HOLD*CYC)/CYC));wait=HOLD*CYC+k*CYC-el}
-    setTimeout(function(){
-      L.classList.add('done');L.setAttribute('aria-busy','false');
-      document.documentElement.classList.remove('bs-lock');
-    },wait);
-  }
-  if(document.readyState==='complete')finish();else window.addEventListener('load',finish);
-})();
-(function(){
-var P=[
-["Hard Water Stain Remover","2 L",339,360,"blu-skie-hard-water-stain-removal","#3B7DC9"],
-["Hard Water Stain Remover, pipeline pack","5 L",630,699,"blu-skie-hard-water-stain-removal-5-litre-pack-for-pipeline-cleaning","#2A64A8",1],
-["Pipeline and Tank Cleaner","12 L",1199,2000,"blu-skie-pipeline-blockage-cleaner-and-water-tank-cleaner-12-litre-pack","#16385F"],
-["Dishwash Gel combo, pack of 3","2 L total",259,399,"blu-skie-dishwash-gel-500ml-and-1-ltr-combo-pack-for-superb-utensil-cleaning-pack-of-3-2-ltr","#8DC63F"],
-["White Floor Cleaner","1 L",99,120,"blu-skie-floor-cleaner","#7FB4E8"],
-["Toilet Bowl Cleaner","500 ml",99,120,"blu-skie-toilet-bowl-cleaner-500-ml","#2E7A34"],
-["Caustic Soda Flakes","950 g",299,399,"blu-skie-caustic-soda-flakes","#4B5A66"],
-["Solar Panel Cleaner","1 L",299,399,"blu-skie-solar-pannel-cleaner-1-litre","#5BB6E0"]];
-var f=new Intl.NumberFormat('en-IN'),g=document.getElementById('grid'),cn=document.getElementById('cn'),n=0;
-g.innerHTML=P.map(function(p){var d=Math.round((1-p[2]/p[3])*100);
-return '<article class="card"><div class="pic"><svg aria-hidden="true"><use href="#bt" style="color:'+p[5]+'"/></svg>'+(p[6]?'<span class="off new">New</span>':d>=5?'<span class="off">-'+d+'%</span>':'')+'<button class="wish" aria-pressed="false" aria-label="Add '+p[0]+' to wishlist">&#9829;</button></div><div class="bd"><h3 class="nm"><a href="https://bluskie.com/product/'+p[4]+'/">'+p[0]+'</a></h3><div class="sz">'+p[1]+'</div><div class="pr"><b>₹'+f.format(p[2])+'</b><s>₹'+f.format(p[3])+'</s></div><button class="btn btn-b add" type="button">Add to cart</button></div></article>'}).join('');
-g.addEventListener('click',function(e){
-  var w=e.target.closest('.wish'),a=e.target.closest('.add');
-  if(w){var on=w.getAttribute('aria-pressed')!=='true';w.setAttribute('aria-pressed',on)}
-  if(a){cn.textContent=++n;a.textContent='Added to cart';fly(a);setTimeout(function(){a.textContent='Add to cart'},1400)}
-});
-var c=document.getElementById('cmp');c.querySelector('input').addEventListener('input',function(e){c.style.setProperty('--p',e.target.value+'%')});
-var end=new Date(document.getElementById('clock').dataset.end).getTime();
-function tick(){var s=Math.max(0,Math.floor((end-Date.now())/1000));
-  document.getElementById('cd').textContent=Math.floor(s/86400);document.getElementById('ch').textContent=Math.floor(s%86400/3600);
-  document.getElementById('cm').textContent=Math.floor(s%3600/60);document.getElementById('cs').textContent=s%60}
-var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,H=document.documentElement,sEl=document.getElementById('cs');
-tick();setInterval(function(){tick();if(!calm)sEl.animate([{transform:'translateY(-35%)',opacity:.2},{transform:'none',opacity:1}],{duration:260,easing:'ease-out'})},1000);
-function fly(b){if(calm)return;var r=b.getBoundingClientRect(),t=cn.getBoundingClientRect(),d=document.createElement('i'),x=t.left+t.width/2-(r.left+r.width/2),y=t.top+t.height/2-(r.top+r.height/2);
- d.style.cssText='position:fixed;z-index:99;left:'+(r.left+r.width/2-9)+'px;top:'+(r.top+r.height/2-9)+'px;width:18px;height:18px;border-radius:50%;background:#8DC63F;box-shadow:0 0 12px #8DC63F;pointer-events:none';
- document.body.appendChild(d);
- d.animate([{transform:'translate(0,0) scale(1)'},{transform:'translate('+x+'px,'+y+'px) scale(.3)',opacity:.4}],{duration:650,easing:'cubic-bezier(.5,-.2,.7,.4)'}).onfinish=function(){d.remove();cn.animate([{transform:'scale(1)'},{transform:'scale(1.6)'},{transform:'scale(1)'}],{duration:350})}}
-var bar=document.querySelector('.bar');addEventListener('scroll',function(){bar.classList.toggle('stuck',scrollY>8)},{passive:true});
-if(!calm){
- H.classList.add('js');
- var h=document.getElementById('h1');h.innerHTML=h.textContent.split(' ').map(function(w,i){return '<span class="wd" style="--i:'+i+'">'+w+'</span>'}).join(' ');
- var bb=document.getElementById('bubs');for(var i=0;i<9;i++){var e=document.createElement('i');e.style.cssText='--s:'+(14+Math.random()*46)+'px;--x:'+(Math.random()*100)+'%;--d:'+(Math.random()*8)+'s;--t:'+(9+Math.random()*7)+'s';bb.appendChild(e)}
- var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){var el=x.target;el.classList.add('in');io.unobserve(el);setTimeout(function(){el.classList.remove('rv','in')},1500)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
- document.querySelectorAll('.trust li,.sec-h,.cat,.card,.offer,.svc>*,.svc dt,.svc dd,.why .list>div').forEach(function(el){el.style.setProperty('--i',[].indexOf.call(el.parentNode.children,el));el.classList.add('rv');io.observe(el)});
- var bp=document.querySelector('.big-price b');bp.textContent='₹0';
- var io2=new IntersectionObserver(function(es){if(es[0].isIntersecting){io2.disconnect();var t0=performance.now();(function step(t){var k=Math.min(1,(t-t0)/1300);bp.textContent='₹'+f.format(Math.round(1199*(1-Math.pow(1-k,3))));if(k<1)requestAnimationFrame(step)})(t0)}},{threshold:.5});io2.observe(bp);
- var inp=c.querySelector('input'),stop=false;
- ['pointerdown','keydown'].forEach(function(v){inp.addEventListener(v,function(){stop=true})});
- function sweep(){var t0=performance.now();(function step(t){if(stop)return;var k=Math.min(1,(t-t0)/2800),v=Math.round(50-44*Math.sin(k*Math.PI*2));inp.value=v;c.style.setProperty('--p',v+'%');if(k<1)requestAnimationFrame(step)})(t0)}
- new MutationObserver(function(m,o){if(!H.classList.contains('bs-lock')){o.disconnect();setTimeout(sweep,1500)}}).observe(H,{attributes:true,attributeFilter:['class']});
-}
-document.getElementById('nb').addEventListener('click',function(){
-  var v=document.getElementById('em'),m=document.getElementById('nm');
-  m.textContent=/^\S+@\S+\.\S+$/.test(v.value)?'Thanks, you’re on the list.':'Enter a valid email address.';
-});
-})();
-</script>
+  <main data-view="shop" hidden>
+    <div class="wrap pg">
+      <h1>Shop</h1>
+      <div class="tools" role="group" aria-label="Filter and sort">
+        <button class="chip" data-f="all" aria-pressed="true">All products</button><button class="chip"
+          data-f="products" aria-pressed="false">Cleaning products</button><button class="chip" data-f="machines"
+          aria-pressed="false">Cleaning machines</button>
+        <select id="sort" aria-label="Sort products">
+          <option value="f">Featured</option>
+          <option value="pa">Price: low to high</option>
+          <option value="pd">Price: high to low</option>
+          <option value="d">Biggest discount</option>
+        </select>
+        <select id="band" aria-label="Filter by price">
+          <option value="0">Any price</option>
+          <option value="1">Under ₹200</option>
+          <option value="2">₹200 to ₹500</option>
+          <option value="3">₹500 to ₹1,500</option>
+          <option value="4">Above ₹1,500</option>
+        </select>
+      </div>
+      <p class="sz" id="count" aria-live="polite"></p>
+      <div class="grid" id="sgrid" style="margin-top:1rem"></div>
+    </div>
+  </main>
+  <main data-view="product" hidden>
+    <div class="wrap pg" id="pv"></div>
+  </main>
+  <main data-view="cart" hidden>
+    <div class="wrap pg" id="cv"></div>
+  </main>
+  <main data-view="wishlist" hidden>
+    <div class="wrap pg">
+      <h1>Wishlist</h1>
+      <div class="grid" id="wgrid" style="margin-top:1.5rem"></div>
+    </div>
+  </main>
+  <main data-view="services" hidden>
+    <div class="wrap pg">
+      <h1>Cleaning services at your place</h1>
+      <p class="lead" style="color:var(--muted);max-width:52ch;margin-top:1rem">Tell us what needs cleaning and we will
+        get back to you. You can also call +91 8382023885.</p>
+      <div class="svcs">
+        <div class="sc">
+          <h3>Water tank cleaning</h3>
+          <p>We clean and maintain your tank so the water you store stays fresh.</p><button class="btn btn-b"
+            type="button" data-svc="Water tank cleaning">Request this service</button>
+        </div>
+        <div class="sc">
+          <h3>Sofa and carpet refresh</h3>
+          <p>Upholstery cleaning for sofas, carpets and office chairs.</p><button class="btn btn-b" type="button"
+            data-svc="Sofa and carpet refresh">Request this service</button>
+        </div>
+        <div class="sc">
+          <h3>Deep home cleaning</h3>
+          <p>Kitchens, bathrooms and every corner, planned around your home.</p><button class="btn btn-b" type="button"
+            data-svc="Deep home cleaning">Request this service</button>
+        </div>
+      </div>
+      <h2 style="font-size:2rem;margin-bottom:1.2rem">Request a service</h2>
+      <form class="form" id="sf">
+        <div class="two"><label>Name<input class="fld" name="Name" required
+              autocomplete="name"></label><label>Phone<input class="fld" name="Phone" type="tel" required
+              autocomplete="tel"></label></div>
+        <label>Service<select id="svsel" name="Service">
+            <option>Water tank cleaning</option>
+            <option>Sofa and carpet refresh</option>
+            <option>Deep home cleaning</option>
+          </select></label>
+        <div class="two"><label>City or area<input class="fld" name="Area" required></label><label>Preferred date<input
+              class="fld" name="Date" type="date"></label></div>
+        <label>Notes<textarea class="fld" name="Notes" rows="3"></textarea></label>
+        <button class="btn btn-g" type="submit">Send request</button>
+        <p class="msg" id="sm" role="status"></p>
+      </form>
+    </div>
+  </main>
+  <main data-view="about" hidden>
+    <div class="wrap pg">
+      <h1>About Bluskie</h1>
+      <div class="prose" style="margin-top:1.5rem">
+        <p>Bluskie is the cleaning brand of E-Purity India Home Care Production, based in Khalilabad, Sant Kabir Nagar,
+          Uttar Pradesh.</p>
+        <p>We make our cleaners in our own factory and sell them direct, so homes, offices and businesses get strong
+          products at fair prices. The range covers water tank and hard water cleaners, floor and toilet cleaners,
+          dishwash and handwash, car wash and solar panel care.</p>
+        <p>Along with products we offer cleaning services: water tank cleaning, sofa and carpet refresh, and deep home
+          cleaning.</p>
+        <p>Want to stock Bluskie or work with us? Call or email and we will get back to you.</p>
+      </div>
+      <div class="row"><a class="btn btn-g" href="#shop">Shop products</a><a class="btn btn-o" href="#contact">Contact
+          us</a></div>
+    </div>
+  </main>
+  <main data-view="contact" hidden>
+    <div class="wrap pg">
+      <h1>Contact us</h1>
+      <div class="ct">
+        <div>
+          <address><span>Village Sariaya, Near Naveen Sabji Mandi Sthal, Khalilabad, Sant Kabir Nagar, Uttar Pradesh
+              272175</span><a href="tel:+918382023885">+91 8382023885</a><a href="tel:+916389630574">+91
+              6389630574</a><a href="mailto:epurityindia@gmail.com">epurityindia@gmail.com</a><span>Customer support is
+              available 24/7.</span></address>
+        </div>
+        <form class="form" id="cf"><label>Name<input class="fld" name="Name" required
+              autocomplete="name"></label><label>Email or phone<input class="fld" name="Contact"
+              required></label><label>Message<textarea class="fld" name="Message" rows="4" required></textarea></label>
+          <button class="btn btn-g" type="submit">Send message</button>
+          <p class="msg" id="cmsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="fg">
+        <div><a class="logo" href="#home" aria-label="Bluskie home"><span class="lg" role="img"
+              aria-label="Bluskie"></span></a>
+          <p style="max-width:34ch">Eco-friendly cleaning products and reliable services for safe, hygienic homes.</p>
+          <div class="news"><input type="email" id="em" placeholder="Your email" aria-label="Email for offers"><button
+              class="btn btn-g" type="button" id="nb">Sign up</button></div>
+          <p id="nm" role="status" style="min-height:1.5em"></p>
+        </div>
+        <div>
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#about">About us</a></li>
+            <li><a href="#contact">Contact us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Policies</h3>
+          <ul>
+            <li><a href="https://bluskie.com/privacy-policy/">Privacy policy</a></li>
+            <li><a href="https://bluskie.com/shipping-policy/">Shipping policy</a></li>
+            <li><a href="https://bluskie.com/terms-and-conditions/">Terms and conditions</a></li>
+            <li><a href="https://bluskie.com/refund-return-policy/">Refund and return policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <address><span>Village Sariaya, Near Naveen Sabji Mandi Sthal, Khalilabad, Sant Kabir Nagar, Uttar Pradesh
+              272175</span><a href="tel:+918382023885">+91 8382023885</a><a href="tel:+916389630574">+91
+              6389630574</a><a href="mailto:epurityindia@gmail.com">epurityindia@gmail.com</a><span><a
+                href="https://www.facebook.com/share/16RwAr3vz5/">Facebook</a>, <a
+                href="https://www.instagram.com/epurity_india">Instagram</a>, <a
+                href="https://youtube.com/@e-purityindia524">YouTube</a></span></address>
+        </div>
+      </div>
+      <p class="fine">© Bluskie 2026. Operated by E-Purity India Home Care Production.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var L = document.getElementById('bs-loader'), CYC = 3400, HOLD = .78, t0 = performance.now();
+      var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+      document.documentElement.classList.add('bs-lock');
+      function finish() {
+        var el = performance.now() - t0, wait;
+        if (calm) { wait = Math.max(0, 900 - el) }
+        else { var k = Math.max(0, Math.ceil((el - HOLD * CYC) / CYC)); wait = HOLD * CYC + k * CYC - el }
+        setTimeout(function () {
+          L.classList.add('done'); L.setAttribute('aria-busy', 'false');
+          document.documentElement.classList.remove('bs-lock');
+        }, wait);
+      }
+      if (document.readyState === 'complete') finish(); else window.addEventListener('load', finish);
+    })();
+    (function () {
+      var C = [
+        ['hard2', 'Hard Water Stain Remover', '2 L', 339, 360, 'products', '#3B7DC9', '', 'For water tank cleaning and hard water stains.'],
+        ['hard5', 'Hard Water Stain Remover, pipeline pack', '5 L', 630, 699, 'products', '#2A64A8', 'n', 'Larger pack for pipeline cleaning and hard water stains.'],
+        ['hard1', 'Hard Water Stain Remover', '1 L', 179, 180, 'products', '#3B7DC9', '', 'A handy size for taps, tiles and tanks.'],
+        ['hard25', 'Hard Water Stain Remover', '25 L', 2500, 3500, 'products', '#16385F', '', 'Bulk pack for commercial use and frequent cleaning.'],
+        ['hardmp', 'Hard Water Remover 1 L + Multi-Purpose Cleaner 500 ml', 'Combo', 360, 399, 'products', '#5BB6E0', '', 'Combo of hard water stain remover and multi-purpose cleaner.'],
+        ['pipe12', 'Pipeline and Tank Cleaner', '12 L', 1199, 2000, 'products', '#16385F', '', 'Clears pipeline blockages and cleans water tanks in one large pack.'],
+        ['mpc', 'Multi-Purpose Cleaner', '500 ml', 169, 199, 'products', '#7FB4E8', '', 'One cleaner for everyday surfaces.'],
+        ['dish3', 'Dishwash Gel, combo pack of 3', '2 L total', 259, 399, 'products', '#8DC63F', '', '500 ml and 1 L bottles for superb utensil cleaning.'],
+        ['dish500', 'Dishwash Gel, pack of 3', '3 x 500 ml', 199, 299, 'products', '#8DC63F', '', 'Utensil cleaning gel in three handy bottles.'],
+        ['dish5', 'Dishwash Gel refill', '5 L', 599, 899, 'products', '#2E7A34', '', 'Refill can for your dishwash bottle.'],
+        ['floor', 'White Floor Cleaner', '1 L', 99, 120, 'products', '#7FB4E8', '', 'For cleaning floors.'],
+        ['blackph', 'Black Phenyl', '1 L', 120, 150, 'products', '#4B5A66', '', 'Phenyl for floor cleaning.'],
+        ['rosephx', 'Rose Phenyl, pack of 2', '2 x 1 L', 169, 198, 'products', '#D6406A', '', 'Rose phenyl for floor cleaning.'],
+        ['whiteph', 'White Phenyl Concentrate, pack of 2', '2 x 100 ml', 187, 0, 'products', '#BCD3EE', '', 'Concentrate that you dilute for floor cleaning.'],
+        ['toilet', 'Toilet Bowl Cleaner', '500 ml', 99, 120, 'products', '#2E7A34', '', 'For cleaning toilet bowls.'],
+        ['caustic', 'Caustic Soda Flakes', '950 g', 299, 399, 'products', '#4B5A66', '', 'Caustic soda flakes for tough cleaning. Use gloves and follow the label.'],
+        ['solar1', 'Solar Panel Cleaner', '1 L', 299, 399, 'products', '#5BB6E0', '', 'For cleaning solar panels.'],
+        ['solar5', 'Solar Panel Cleaner', '5 L', 799, 899, 'products', '#5BB6E0', 'n', 'For cleaning solar panels, in a larger pack.'],
+        ['car1', 'Car Wash Foam Shampoo', '1 L', 289, 299, 'products', '#3B7DC9', '', 'Foaming shampoo for cars and bikes.'],
+        ['car5', 'Car Wash Shampoo', '5 L', 849, 1099, 'products', '#2A64A8', '', 'Foaming shampoo for cars and bikes, in a 5 L pack.'],
+        ['hw5', 'Handwash Refill, rose', '5 L', 659, 0, 'products', '#D6406A', '', 'Rose handwash in a 5 L refill.'],
+        ['hw500', 'Handwash, rose', '500 ml', 119, 120, 'products', '#D6406A', '', 'Rose handwash in a 500 ml bottle.'],
+        ['fabric', 'Fabric Whitener', '1 L', 150, 159, 'products', '#7FB4E8', '', 'Removes dust and tough stains from white clothes only.'],
+        ['citric', 'Citric Acid Crystals (Nimbu Sat)', '1 kg', 349, 399, 'products', '#E0A526', '', '100% pure, food-grade crystals for home and kitchen use.'],
+        ['uphol', 'Upholstery Cleaner', '5 L', 1499, 0, 'products', '#16385F', '', 'For sofas, carpets and office chairs.'],
+        ['vac', 'Vacuum Cleaner, double-stage motor', '30 L', 14599, 14999, 'machines', '#4B5A66', '', 'Powerful suction with a double-stage motor.'],
+        ['wash', 'Pressure Washer, 2000 W, 200 bar', '2000 W', 5299, 5999, 'machines', '#4B5A66', 's', 'Well suited to car washing.']];
+      var Q = {}; C.forEach(function (p) { Q[p[0]] = p });
+      var f = new Intl.NumberFormat('en-IN'), R = function (v) { return '₹' + f.format(v) }, $ = function (s) { return document.querySelector(s) }, cn = $('#cn');
+      var S = { cat: 'all', q: '', sort: 'f', band: 0 }, cart = {}, wish = [];
+      try { cart = JSON.parse(localStorage.getItem('bs-cart')) || {}; wish = JSON.parse(localStorage.getItem('bs-wish')) || [] } catch (e) { }
+      wish = wish.filter(function (k) { return Q[k] });
+      function save() { try { localStorage.setItem('bs-cart', JSON.stringify(cart)); localStorage.setItem('bs-wish', JSON.stringify(wish)) } catch (e) { } }
+      function count() { var n = 0; for (var k in cart) if (Q[k]) n += cart[k]; cn.textContent = n }
+      function bt(p) { return '<svg aria-hidden="true"><use href="#bt" style="color:' + p[6] + '"/></svg>' }
+      function dd(p) { return p[4] > p[3] ? 1 - p[3] / p[4] : 0 }
+      function card(p) {
+        var d = Math.round(dd(p) * 100), s = p[7] === 's';
+        return '<article class="card"><div class="pic" data-go="' + p[0] + '" style="cursor:pointer">' + bt(p) + (p[7] === 'n' ? '<span class="off new">New</span>' : s ? '<span class="off new">Sold out</span>' : d >= 5 ? '<span class="off">-' + d + '%</span>' : '') + '<button class="wish" data-w="' + p[0] + '" aria-pressed="' + (wish.indexOf(p[0]) > -1) + '" aria-label="Save ' + p[1] + ' to wishlist">&#9829;</button></div><div class="bd"><h3 class="nm"><a href="#product-' + p[0] + '">' + p[1] + '</a></h3><div class="sz">' + p[2] + '</div><div class="pr"><b>' + R(p[3]) + '</b>' + (p[4] > p[3] ? '<s>' + R(p[4]) + '</s>' : '') + '</div>' + (s ? '<button class="btn btn-o" disabled>Sold out</button>' : '<button class="btn btn-b add" data-a="' + p[0] + '">Add to cart</button>') + '</div></article>'
+      }
+      $('#grid').innerHTML = ['hard2', 'hard5', 'pipe12', 'dish3', 'floor', 'toilet', 'caustic', 'solar1'].map(function (k) { return card(Q[k]) }).join('');
+      function shop() {
+        var l = C.filter(function (p) { var t = p[3]; return (S.cat === 'all' || p[5] === S.cat) && (!S.q || (p[1] + ' ' + p[2] + ' ' + p[8]).toLowerCase().indexOf(S.q.toLowerCase()) > -1) && (!S.band || [0, t < 200, t >= 200 && t <= 500, t > 500 && t <= 1500, t > 1500][S.band]) });
+        var so = { pa: function (a, b) { return a[3] - b[3] }, pd: function (a, b) { return b[3] - a[3] }, d: function (a, b) { return dd(b) - dd(a) } }; if (so[S.sort]) l.sort(so[S.sort]);
+        $('#sgrid').innerHTML = l.length ? l.map(card).join('') : '<div class="empty" style="grid-column:1/-1"><h2>No products match</h2><p>Try a different word or clear the filters.</p><button class="btn btn-b" data-clear>Clear filters</button></div>';
+        $('#count').textContent = l.length + (l.length === 1 ? ' product' : ' products') + (S.q ? ' for “' + S.q + '”' : '');
+        document.querySelectorAll('.chip[data-f]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === S.cat) }); $('#sort').value = S.sort; $('#band').value = S.band
+      }
+      function prod(id) {
+        var p = Q[id], v = $('#pv'); if (!p) { location.hash = 'shop'; return }
+        var o = p[4] > p[3], s = p[7] === 's', rel = C.filter(function (x) { return x[5] === p[5] && x[0] !== id }).slice(0, 4); document.title = p[1] + ' | Bluskie';
+        v.innerHTML = '<p class="crumb"><a href="#shop">Shop</a> / ' + p[1] + '</p><div class="pd"><div class="pic">' + bt(p) + '<svg class="st s1" aria-hidden="true"><use href="#sp"/></svg><svg class="st s2" aria-hidden="true"><use href="#sp"/></svg></div><div><h1>' + p[1] + ', ' + p[2] + '</h1><div class="big"><b>' + R(p[3]) + '</b>' + (o ? '<s>' + R(p[4]) + '</s><span class="off">Save ' + R(p[4] - p[3]) + '</span>' : '') + '</div><p style="color:var(--muted);max-width:50ch">' + p[8] + '</p><div class="row"><div class="qty"><button data-q="-1" aria-label="Fewer">&minus;</button><span id="pq" aria-live="polite">1</span><button data-q="1" aria-label="More">+</button></div>' + (s ? '<button class="btn btn-o" disabled>Sold out</button>' : '<button class="btn btn-b" data-pa="' + id + '">Add to cart</button><button class="btn btn-g" data-buy="' + id + '">Buy now</button>') + '<button class="chip" data-w="' + id + '" aria-pressed="' + (wish.indexOf(id) > -1) + '">Save to wishlist</button></div><dl class="facts"><dt>Size</dt><dd>' + p[2] + '</dd><dt>Category</dt><dd>' + (p[5] === 'machines' ? 'Cleaning machines' : 'Cleaning products') + '</dd><dt>Sold by</dt><dd>E-Purity India Home Care Production</dd></dl></div></div>' + (rel.length ? '<h2 style="margin:3rem 0 1.2rem;font-size:2rem">More like this</h2><div class="grid">' + rel.map(card).join('') + '</div>' : '')
+      }
+      function cartv() {
+        var ids = Object.keys(cart).filter(function (k) { return Q[k] && cart[k] > 0 }), v = $('#cv'), t = 0;
+        if (!ids.length) { v.innerHTML = '<h1>Your cart</h1><div class="empty"><h2>Your cart is empty</h2><p>Add a few cleaners and they will show up here.</p><a class="btn btn-g" href="#shop">Browse products</a></div>'; return }
+        v.innerHTML = '<h1>Your cart</h1><div class="cart"><div>' + ids.map(function (k) { var p = Q[k], l = p[3] * cart[k]; t += l; return '<div class="ci"><div class="th">' + bt(p) + '</div><div><a href="#product-' + k + '"><b>' + p[1] + '</b></a><div class="sz">' + p[2] + ', ' + R(p[3]) + ' each</div><button class="rm" data-rm="' + k + '">Remove</button></div><div class="qty"><button data-c="' + k + '" data-d="-1" aria-label="Fewer">&minus;</button><span>' + cart[k] + '</span><button data-c="' + k + '" data-d="1" aria-label="More">+</button></div><b>' + R(l) + '</b></div>' }).join('') + '</div><aside class="sum"><h2 style="font-size:1.6rem;margin-bottom:1rem">Order summary</h2><div><span>Subtotal</span><span>' + R(t) + '</span></div><div><span>Shipping</span><span>Shown at checkout</span></div><div class="tot"><span>Total</span><span>' + R(t) + '</span></div><a class="btn btn-g" style="width:100%;margin-top:1rem" href="https://bluskie.com/checkout/">Proceed to checkout</a></aside></div>'
+      }
+      function wl() { $('#wgrid').innerHTML = wish.length ? wish.map(function (k) { return card(Q[k]) }).join('') : '<div class="empty" style="grid-column:1/-1"><h2>Nothing saved yet</h2><p>Tap the heart on any product to keep it here.</p><a class="btn btn-g" href="#shop">Browse products</a></div>' }
+      var T = { home: 'Bluskie | Cleaning products and services', shop: 'Shop', services: 'Cleaning services', about: 'About us', contact: 'Contact us', cart: 'Your cart', wishlist: 'Wishlist' };
+      function route() {
+        var h = location.hash.slice(1) || 'home', v = h.indexOf('product-') === 0 ? 'product' : h === 'top' ? 'home' : h; if (!T[v] && v !== 'product') v = 'home';
+        document.querySelectorAll('[data-view]').forEach(function (m) { var on = m.dataset.view === v; if (m.hidden === on) { m.hidden = !on; if (on && !calm) m.animate([{ opacity: 0, transform: 'translateY(14px)' }, { opacity: 1, transform: 'none' }], { duration: 420, easing: 'ease-out' }) } });
+        if (v === 'shop') shop(); else if (v === 'product') prod(h.slice(8)); else if (v === 'cart') cartv(); else if (v === 'wishlist') wl();
+        if (v !== 'product') document.title = T[v] + (v === 'home' ? '' : ' | Bluskie');
+        document.querySelectorAll('.menu a').forEach(function (a) { var on = a.getAttribute('href') === '#' + v && (v !== 'shop' || (a.dataset.cat || 'all') === S.cat); if (on) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current') });
+        count()
+      }
+      addEventListener('hashchange', function () { route(); scrollTo({ top: 0, behavior: 'instant' }) });
+      document.addEventListener('click', function (e) {
+        var t = e.target, b;
+        if (b = t.closest('[data-w]')) { var id = b.dataset.w, i = wish.indexOf(id); if (i > -1) wish.splice(i, 1); else wish.push(id); save(); document.querySelectorAll('[data-w="' + id + '"]').forEach(function (x) { x.setAttribute('aria-pressed', i < 0) }); if (location.hash === '#wishlist') wl(); return }
+        if (b = t.closest('[data-a],[data-pa],[data-buy]')) { var k = b.dataset.a || b.dataset.pa || b.dataset.buy, q = b.dataset.a ? 1 : +$('#pq').textContent; cart[k] = Math.min(99, (cart[k] || 0) + q); save(); count(); if (b.dataset.buy) { location.hash = 'cart'; return } b.textContent = 'Added to cart'; fly(b); setTimeout(function () { b.textContent = 'Add to cart' }, 1400); return }
+        if (b = t.closest('[data-q]')) { var s = $('#pq'); s.textContent = Math.max(1, Math.min(99, +s.textContent + +b.dataset.q)); return }
+        if (b = t.closest('[data-c]')) { var c2 = b.dataset.c; cart[c2] = Math.max(0, cart[c2] + +b.dataset.d); if (!cart[c2]) delete cart[c2]; save(); cartv(); count(); return }
+        if (b = t.closest('[data-rm]')) { delete cart[b.dataset.rm]; save(); cartv(); count(); return }
+        if (b = t.closest('[data-go]')) { location.hash = 'product-' + b.dataset.go; return }
+        if (b = t.closest('[data-f]')) { S.cat = b.dataset.f; route(); return }
+        if (b = t.closest('a[data-cat]')) { S.cat = b.dataset.cat; S.q = ''; setTimeout(route, 0); return }
+        if (b = t.closest('[data-svc]')) { $('#svsel').value = b.dataset.svc; $('#sf').scrollIntoView({ behavior: 'smooth', block: 'center' }); return }
+        if (t.closest('[data-clear]')) { S.cat = 'all'; S.q = ''; S.band = 0; $('#q').value = ''; route() }
+      });
+      $('#sort').addEventListener('change', function (e) { S.sort = e.target.value; shop() }); $('#band').addEventListener('change', function (e) { S.band = +e.target.value; shop() });
+      function go() { S.q = $('#q').value.trim(); S.cat = 'all'; if (location.hash === '#shop') route(); else location.hash = 'shop' }
+      $('#qb').addEventListener('click', go); $('#q').addEventListener('keydown', function (e) { if (e.key === 'Enter') go() });
+      function mailto(id, sub, mid) { var fm = $(id); fm.addEventListener('submit', function (e) { e.preventDefault(); var b = [].map.call(fm.elements, function (x) { return x.name && x.value ? x.name + ': ' + x.value : '' }).filter(Boolean).join('\n'); location.href = 'mailto:epurityindia@gmail.com?subject=' + encodeURIComponent(sub) + '&body=' + encodeURIComponent(b); $(mid).textContent = 'Opening your email app. You can also call +91 8382023885.' }) }
+      mailto('#sf', 'Cleaning service request', '#sm'); mailto('#cf', 'Message from the Bluskie website', '#cmsg');
+      route();
+      var c = document.getElementById('cmp'); c.querySelector('input').addEventListener('input', function (e) { c.style.setProperty('--p', e.target.value + '%') });
+      var end = new Date(document.getElementById('clock').dataset.end).getTime();
+      function tick() {
+        var s = Math.max(0, Math.floor((end - Date.now()) / 1000));
+        document.getElementById('cd').textContent = Math.floor(s / 86400); document.getElementById('ch').textContent = Math.floor(s % 86400 / 3600);
+        document.getElementById('cm').textContent = Math.floor(s % 3600 / 60); document.getElementById('cs').textContent = s % 60
+      }
+      var calm = matchMedia('(prefers-reduced-motion: reduce)').matches, H = document.documentElement, sEl = document.getElementById('cs');
+      tick(); setInterval(function () { tick(); if (!calm) sEl.animate([{ transform: 'translateY(-35%)', opacity: .2 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'ease-out' }) }, 1000);
+      function fly(b) {
+        if (calm) return; var r = b.getBoundingClientRect(), t = cn.getBoundingClientRect(), d = document.createElement('i'), x = t.left + t.width / 2 - (r.left + r.width / 2), y = t.top + t.height / 2 - (r.top + r.height / 2);
+        d.style.cssText = 'position:fixed;z-index:99;left:' + (r.left + r.width / 2 - 9) + 'px;top:' + (r.top + r.height / 2 - 9) + 'px;width:18px;height:18px;border-radius:50%;background:#8DC63F;box-shadow:0 0 12px #8DC63F;pointer-events:none';
+        document.body.appendChild(d);
+        d.animate([{ transform: 'translate(0,0) scale(1)' }, { transform: 'translate(' + x + 'px,' + y + 'px) scale(.3)', opacity: .4 }], { duration: 650, easing: 'cubic-bezier(.5,-.2,.7,.4)' }).onfinish = function () { d.remove(); cn.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.6)' }, { transform: 'scale(1)' }], { duration: 350 }) }
+      }
+      var bar = document.querySelector('.bar'); addEventListener('scroll', function () { bar.classList.toggle('stuck', scrollY > 8) }, { passive: true });
+      if (!calm) {
+        H.classList.add('js');
+        var h = document.getElementById('h1'); h.innerHTML = h.textContent.split(' ').map(function (w, i) { return '<span class="wd" style="--i:' + i + '">' + w + '</span>' }).join(' ');
+        var bb = document.getElementById('bubs'); for (var i = 0; i < 9; i++) { var e = document.createElement('i'); e.style.cssText = '--s:' + (14 + Math.random() * 46) + 'px;--x:' + (Math.random() * 100) + '%;--d:' + (Math.random() * 8) + 's;--t:' + (9 + Math.random() * 7) + 's'; bb.appendChild(e) }
+        var io = new IntersectionObserver(function (es) { es.forEach(function (x) { if (x.isIntersecting) { var el = x.target; el.classList.add('in'); io.unobserve(el); setTimeout(function () { el.classList.remove('rv', 'in') }, 1500) } }) }, { threshold: .15, rootMargin: '0px 0px -6% 0px' });
+        document.querySelectorAll('.trust li,.sec-h,.cat,.card,.offer,.svc>*,.svc dt,.svc dd,.why .list>div').forEach(function (el) { el.style.setProperty('--i', [].indexOf.call(el.parentNode.children, el)); el.classList.add('rv'); io.observe(el) });
+        var bp = document.querySelector('.big-price b'); bp.textContent = '₹0';
+        var io2 = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { io2.disconnect(); var t0 = performance.now(); (function step(t) { var k = Math.min(1, (t - t0) / 1300); bp.textContent = '₹' + f.format(Math.round(1199 * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step) })(t0) } }, { threshold: .5 }); io2.observe(bp);
+        var inp = c.querySelector('input'), stop = false;
+        ['pointerdown', 'keydown'].forEach(function (v) { inp.addEventListener(v, function () { stop = true }) });
+        function sweep() { var t0 = performance.now(); (function step(t) { if (stop) return; var k = Math.min(1, (t - t0) / 2800), v = Math.round(50 - 44 * Math.sin(k * Math.PI * 2)); inp.value = v; c.style.setProperty('--p', v + '%'); if (k < 1) requestAnimationFrame(step) })(t0) }
+        new MutationObserver(function (m, o) { if (!H.classList.contains('bs-lock')) { o.disconnect(); setTimeout(sweep, 1500) } }).observe(H, { attributes: true, attributeFilter: ['class'] });
+      }
+      document.getElementById('nb').addEventListener('click', function () {
+        var v = document.getElementById('em'), m = document.getElementById('nm');
+        m.textContent = /^\S+@\S+\.\S+$/.test(v.value) ? 'Thanks, you’re on the list.' : 'Enter a valid email address.';
+      });
+    })();
+  </script>
 </body>
+
 </html>
