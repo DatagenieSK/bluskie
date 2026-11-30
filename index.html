@@ -61,10 +61,13 @@ a{color:inherit}h1,h2,h3{font-family:"Plus Jakarta Sans",system-ui,sans-serif;fo
 .more{font-weight:800;color:var(--brand)}
 .cats{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:1rem}
 .cat{position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:1.6rem;min-height:190px;border-radius:24px;text-decoration:none}
-.cat h3{font-size:1.7rem}.cat p{margin:.3rem 0 0;max-width:32ch}
+.cat h3{font-size:1.7rem;position:relative;z-index:2}.cat p{margin:.3rem 0 0;max-width:32ch;position:relative;z-index:2}
 .cat.big{grid-row:span 2;border-radius:40px;background:var(--deep);color:#fff}.cat.big h3{font-size:2.3rem}
-.cat.mid{background:var(--wash)}.cat.low{background:var(--gwash)}
+.cat.mid{background:var(--wash);color:var(--ink)}.cat.low{background:var(--gwash);color:var(--ink)}
 .cat svg{position:absolute;right:8%;top:8%;width:34%;max-width:170px;aspect-ratio:100/130;height:auto;transform:rotate(8deg)}
+.cat-img{position:absolute;right:0;bottom:0;width:48%;max-width:240px;height:auto;object-fit:contain;pointer-events:none;z-index:1;transition:transform .4s ease}
+.cat.big .cat-img{width:52%;max-width:320px;bottom:5%;right:2%}
+.cat:hover .cat-img{transform:scale(1.05) translateY(-4px)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .pic{position:relative;display:grid;place-items:center;aspect-ratio:1;background:var(--wash)}
@@ -296,9 +299,21 @@ select,.fld{border:2px solid var(--line);border-radius:14px;background:var(--sur
 <section class="sec"><div class="wrap">
  <div class="sec-h"><h2>Find what you need to clean</h2></div>
  <div class="cats">
-  <a class="cat big" href="#shop" data-cat="products"><svg aria-hidden="true"><use href="#bt" style="color:#8DC63F"/></svg><h3>Cleaning products</h3><p>Hard water removers, phenyl, dishwash, handwash, car wash and more.</p></a>
-  <a class="cat mid" href="#shop" data-cat="machines"><h3>Cleaning machines</h3><p>Vacuum cleaners and pressure washers.</p></a>
-  <a class="cat low" href="#services"><h3>Cleaning services</h3><p>Water tank, sofa and deep home cleaning.</p></a>
+  <a class="cat big" href="#shop" data-cat="products">
+   <img class="cat-img" src="cleaningproduct.png" alt="Cleaning products" loading="lazy">
+   <h3>Cleaning products</h3>
+   <p>Hard water removers, phenyl, dishwash, handwash, car wash and more.</p>
+  </a>
+  <a class="cat mid" href="#shop" data-cat="machines">
+   <img class="cat-img" src="vachum.png" alt="Cleaning machines" loading="lazy">
+   <h3>Cleaning machines</h3>
+   <p>Vacuum cleaners and pressure washers.</p>
+  </a>
+  <a class="cat low" href="#services">
+   <img class="cat-img" src="cleanisevices.png" alt="Cleaning services" loading="lazy">
+   <h3>Cleaning services</h3>
+   <p>Water tank, sofa and deep home cleaning.</p>
+  </a>
  </div>
 </div></section>
 
